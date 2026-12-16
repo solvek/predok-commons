@@ -30,6 +30,17 @@ node tools/copy.mjs --manifest commons.json [--source <checkout of this repo>] [
 The manifest lists what goes where (see the header of `tools/copy.mjs`); `--check` fails when the copy differs.
 The source can be any checkout laid out the same way, so a private repository can be a source too.
 
+## The manual of the Predok skill
+
+```bash
+node tools/manual.mjs --out <skills/predok/references> [--check]
+```
+
+Writes the English knowledge base (`knowledge/en/`) as the manual the skill carries: one file per page with its
+YAML block, links between pages as relative paths, no text for people only, a closing «Linked from» list and
+`catalog.md` (pages by region, kind of record, confession and place). `--check` fails when the folder differs.
+The code is `src/manual/`; the rules of the pages are in `knowledge/uk/README.md`.
+
 ## Development
 
 ```bash
