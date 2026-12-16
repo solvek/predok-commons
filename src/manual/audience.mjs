@@ -73,18 +73,27 @@ export function parseSegments(file, body) {
 }
 
 /**
- * The Markdown one audience (`"human"` or `"agents"`) gets, without markers. `awards` runs are dropped
- * unless `awards` is set; `chat` runs are kept unless `chat` is false.
+ * What one audience (`"human"` or `"agents"`) gets, as pieces `{ cards, text }`: the runs of its segments, those
+ * inside `cards` markers kept apart from the rest. `awards` runs are dropped unless `awards` is set; `chat` runs
+ * are kept unless `chat` is false.
  */
-export function viewText(segments, audience, options = {}) {
+export function viewPieces(segments, audience, options = {}) {
   const { chat = true, awards = false } = options;
-  return segments
-    .filter(
-      (segment) =>
-        (segment.audience === "both" || segment.audience === audience) &&
-        (chat || !segment.chat) &&
-        (awards || !segment.awards),
-    )
-    .map((segment) => segment.text)
+  const pieces = [];
+  for (const segment of segments) {
+    if (segment.audience !== "both" && segment.audience !== audience) continue;
+    if (segment.chat && !chat) continue;
+    if (segment.awards && !awards) continue;
+    const last = pieces.at(-1);
+    if (last?.cards === segment.cards) last.text += segment.text;
+    else pieces.push({ cards: segment.cards, text: segment.text });
+  }
+  return pieces;
+}
+
+/** The Markdown one audience gets, without markers (`viewPieces` joined). */
+export function viewText(segments, audience, options = {}) {
+  return viewPieces(segments, audience, options)
+    .map((piece) => piece.text)
     .join("");
 }

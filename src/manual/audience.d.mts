@@ -15,8 +15,19 @@ export interface ViewOptions {
   awards?: boolean;
 }
 
+/** A run of a view: plain Markdown, or the Markdown inside a pair of `cards` markers. */
+export interface Piece {
+  cards: boolean;
+  text: string;
+}
+
 export const MARKERS: readonly ["human", "agents", "chat", "cards", "awards"];
 export function parseSegments(file: string, body: string): Segment[];
+export function viewPieces(
+  segments: readonly Segment[],
+  audience: Audience,
+  options?: ViewOptions,
+): Piece[];
 export function viewText(
   segments: readonly Segment[],
   audience: Audience,

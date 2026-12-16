@@ -126,14 +126,16 @@ export function slugOfFile(file) {
 
 /**
  * One page: `{ slug, file, title, description, updated, status, facets, segments }`; `segments` is the body
- * split by its audience markers (`audience.mjs`), the blocks about units for contributions left out.
+ * split by its audience markers (`audience.mjs`). The blocks about units for contributions are left out unless
+ * `options.awards` is set (the site keeps them while units are awarded).
  */
-export function parseWikiFile(file, source) {
+export function parseWikiFile(file, source, options = {}) {
+  const { awards = false } = options;
   const match = /^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/u.exec(source);
   if (match === null) throw new Error(`${file}: no frontmatter`);
   const front = parseFront(file, match[1] ?? "");
   const segments = parseSegments(file, match[2] ?? "").filter(
-    (segment) => !segment.awards,
+    (segment) => awards || !segment.awards,
   );
   return {
     slug: slugOfFile(file),
@@ -182,6 +184,17 @@ export class Wiki {
       a.slug.localeCompare(b.slug),
     );
   }
+
+  /** Pages above a page, the root first: the section index pages on its path. */
+  parents(slug) {
+    const parts = slug === "" ? [] : slug.split("/");
+    const found = [];
+    for (let i = 0; i < parts.length; i += 1) {
+      const doc = this.#bySlug.get(parts.slice(0, i).join("/"));
+      if (doc !== undefined) found.push(doc);
+    }
+    return found;
+  }
 }
 
 /** The paths of the `.md` files under `root` (the rules file `README.md` is not a page), with `/` separators. */
@@ -216,9 +229,9 @@ export function linkTarget(wiki, doc, href) {
   return target === undefined ? undefined : { target, hash };
 }
 
-/** The pages `see` names, in its order; unknown slugs are left out (`graphProblems` names them). */
+/** The pages `see` names (a page without facets, such as a help page, names none), in its order; unknown slugs are left out (`graphProblems` names them). */
 export function seeAlso(wiki, doc) {
-  return doc.facets.see.flatMap((slug) => {
+  return (doc.facets?.see ?? []).flatMap((slug) => {
     const target = wiki.get(slug);
     return target === undefined ? [] : [target];
   });
@@ -265,7 +278,7 @@ export function graphProblems(wiki) {
     if (wiki.get(`sources/${code}`) === undefined)
       problems.push(`no page sources/${code}`);
   for (const doc of wiki.all())
-    for (const slug of doc.facets.see) {
+    for (const slug of doc.facets?.see ?? []) {
       if (slug === doc.slug)
         problems.push(`${doc.file}: see names the page itself`);
       else if (wiki.get(slug) === undefined)

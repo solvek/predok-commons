@@ -4,14 +4,20 @@ import { tmpdir } from "node:os";
 import { join, posix } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { KNOWLEDGE_DIR } from "../src/knowledge.mjs";
-import { parseSegments, viewText } from "../src/manual/audience.mjs";
+import {
+  parseSegments,
+  viewPieces,
+  viewText,
+} from "../src/manual/audience.mjs";
 import { siteMarkdownLinks, skillManual } from "../src/manual/manual.mjs";
 import {
+  CONFESSION_NAMES,
   graphProblems,
   parseFront,
   parseWikiFile,
   readWiki,
   Wiki,
+  WIKI_CONFESSIONS,
   WIKI_RECORDS,
   WIKI_REGIONS,
 } from "../src/manual/wiki.mjs";
@@ -216,5 +222,82 @@ describe("the tool", () => {
       remove: ["old.md"],
     });
     expect(readFileSync(join(dir, "notes.txt"), "utf8")).toBe("d");
+  });
+});
+
+describe("what the site needs besides the manual", () => {
+  const body =
+    "all\n<!-- human -->\npeople\n<!-- /human -->\n<!-- chat -->\nabout chat\n<!-- /chat -->\n<!-- cards -->\n### A\n<!-- awards -->\nunits\n<!-- /awards -->\n<!-- /cards -->\nend\n";
+  const segments = parseSegments("x.md", body);
+
+  it("keeps the blocks about units only when asked, the chat ones unless refused", () => {
+    expect(viewText(segments, "agents")).toBe("all\nabout chat\n### A\nend\n");
+    expect(viewText(segments, "agents", { awards: true })).toBe(
+      "all\nabout chat\n### A\nunits\nend\n",
+    );
+    expect(viewText(segments, "agents", { chat: false })).toBe(
+      "all\n### A\nend\n",
+    );
+    const front =
+      '---\ntitle: "T"\ndescription: "D"\nupdated: 2026-01-02\nstatus: draft\n---\n';
+    expect(
+      parseWikiFile("a.md", `${front}x\n<!-- awards -->\nu\n<!-- /awards -->\n`)
+        .segments,
+    ).toHaveLength(1);
+    expect(
+      parseWikiFile(
+        "a.md",
+        `${front}x\n<!-- awards -->\nu\n<!-- /awards -->\n`,
+        {
+          awards: true,
+        },
+      ).segments,
+    ).toHaveLength(2);
+  });
+
+  it("gives the pieces of a view, the `cards` runs apart", () => {
+    expect(viewPieces(segments, "human", { chat: false })).toEqual([
+      { cards: false, text: "all\npeople\n" },
+      { cards: true, text: "### A\n" },
+      { cards: false, text: "end\n" },
+    ]);
+    expect(viewPieces(segments, "human")[0]?.text).toBe(
+      "all\npeople\nabout chat\n",
+    );
+  });
+
+  it("lists the parents of a page, the root first", () => {
+    const tree = new Wiki([
+      page("index.md", "Start", ""),
+      page("regions/index.md", "Regions", ""),
+      page("regions/volyn.md", "Volyn", ""),
+    ]);
+    expect(tree.parents("regions/volyn").map((doc) => doc.slug)).toEqual([
+      "",
+      "regions",
+    ]);
+    expect(tree.parents("")).toEqual([]);
+  });
+
+  it("keeps the declaration of the codes in step with the module", () => {
+    const declared = readFileSync(
+      new URL("../src/manual/wiki.d.mts", import.meta.url),
+      "utf8",
+    );
+    for (const [name, codes] of Object.entries({
+      WIKI_REGIONS,
+      WIKI_CONFESSIONS,
+      WIKI_RECORDS,
+    })) {
+      const found = new RegExp(
+        `export const ${name}: readonly \\[([^\\]]*)\\]`,
+        "u",
+      ).exec(declared);
+      expect(found, name).not.toBeNull();
+      expect(
+        [...(found?.[1] ?? "").matchAll(/"([^"]+)"/gu)].map((m) => m[1]),
+      ).toEqual([...codes]);
+    }
+    expect(Object.keys(CONFESSION_NAMES)).toEqual([...WIKI_CONFESSIONS]);
   });
 });
