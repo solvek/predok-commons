@@ -1,0 +1,39 @@
+# predok-commons
+
+What the Predok projects share, in the open. Two parts with different rhythms:
+
+| Part             | What                                                                                                                                      | How consumers take it                                                                                                         |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| `src/`, `tools/` | The code library: small plain-ESM modules (no dependencies, Node 20) and the tool that copies them. See [`src/README.md`](src/README.md). | At a version tag: `github:solvek/predok-commons#vX.Y.Z` as a dependency, or copies pulled by `tools/copy.mjs` and a manifest. |
+| `knowledge/`     | The knowledge base of Ukrainian genealogy (the manual for people and agents).                                                             | The newest.                                                                                                                   |
+
+Used by [Predok](https://predok.ai) (the site and the database), the Predok skill plugin
+([`solvek/predok`](https://github.com/solvek/predok)) and Imennyk
+([`solvek/imennyk`](https://github.com/solvek/imennyk)).
+
+## Use as a dependency
+
+```json
+{ "dependencies": { "@predok/commons": "github:solvek/predok-commons#v0.1.0" } }
+```
+
+```js
+import { esc } from "@predok/commons/html.mjs";
+```
+
+## Copy files into a repository without an install step
+
+```bash
+node tools/copy.mjs --manifest commons.json [--source <checkout of this repo>] [--check]
+```
+
+The manifest lists what goes where (see the header of `tools/copy.mjs`); `--check` fails when the copy differs.
+The source can be any checkout laid out the same way, so a private repository can be a source too.
+
+## Development
+
+```bash
+pnpm install && pnpm typecheck && pnpm lint && pnpm test
+```
+
+Licence: MIT.

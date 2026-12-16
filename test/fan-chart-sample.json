@@ -1,0 +1,74 @@
+{
+  "root": "person-sample",
+  "rows": [
+    {
+      "n": 1,
+      "id": "I1",
+      "name": "Ivan Testenko",
+      "b": "1900-05-01",
+      "d": "1970-01-02"
+    },
+    {
+      "n": 2,
+      "id": "I2",
+      "name": "Petro Testenko",
+      "b": "1870-03-04",
+      "l": 3,
+      "t": "birth record names both parents"
+    },
+    {
+      "n": 3,
+      "id": "I3",
+      "name": "Maria Zrazkova",
+      "b": "ABT 1875",
+      "l": 2,
+      "s": "ambiguous",
+      "alt": "Another Maria of the same village"
+    },
+    { "n": 4, "id": "I4", "name": "Hryhorii Testenko", "b": "1840", "l": 3 },
+    { "n": 5, "id": "I5", "name": "Oksana Vymyslena", "b": "1845", "l": 1 },
+    {
+      "n": 6,
+      "id": "I6",
+      "name": "Stepan Zrazkov",
+      "b": "1850",
+      "l": 2,
+      "s": "disputed"
+    },
+    { "n": 7, "id": "I7", "name": "Hanna Nevidoma", "l": 0 }
+  ],
+  "forks": [
+    {
+      "n": 3,
+      "who": "Maria Zrazkova",
+      "labels": ["Maria, daughter of Stepan", "Maria, daughter of Pavlo"],
+      "probs": [
+        { "p": 0.7, "lo": 0.5, "hi": 0.85, "date": "2026-12-16" },
+        { "p": 0.3, "lo": 0.15, "hi": 0.5, "date": "2026-12-16" }
+      ],
+      "alts": [
+        [
+          { "n": 6, "id": "I8", "name": "Pavlo Inshyi", "l": 1 },
+          { "n": 7, "id": "I9", "name": "Kateryna Insha", "l": 1 }
+        ]
+      ]
+    }
+  ],
+  "src": {
+    "I2": [{ "cid": "c-birth", "own": ["birth 1870"], "kid": [] }],
+    "I4": [{ "cid": "c-birth", "own": [], "kid": ["Petro"] }]
+  },
+  "cit": {
+    "c-birth": {
+      "src": "Metric book of a fictional parish, births 1870",
+      "loc": "12",
+      "links": [
+        ["Scan", "https://example.org/scan/12", 1],
+        ["Card", "https://example.org/e/S1", 0],
+        ["Not online", "", 1]
+      ],
+      "note": "Entry 14: Petro, son of Hryhorii Testenko and Oksana. <b>not html</b> & \"quotes\"",
+      "d": "1870-03-04"
+    }
+  }
+}
