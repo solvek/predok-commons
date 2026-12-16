@@ -1,7 +1,7 @@
 {
   "name": "@predok/commons",
-  "version": "0.1.0",
-  "description": "Shared code of Predok, the Predok skill plugin and Imennyk: small plain-ESM modules and the tool that copies them",
+  "version": "0.2.0",
+  "description": "What the Predok projects share in the open: small plain-ESM modules, the tool that copies them, and the knowledge base of Ukrainian genealogy",
   "license": "MIT",
   "type": "module",
   "private": true,

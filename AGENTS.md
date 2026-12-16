@@ -12,4 +12,5 @@
 - **Releases.** Consumers pin a tag. After a change that consumers should take, bump `version` in `package.json`
   and tag the commit `v<version>` (`git tag v0.2.0 && git push origin v0.2.0`). Tags are never moved.
 - Code, identifiers, comments and commit messages are in English. The knowledge base keeps its own languages.
+- **Knowledge base** (`knowledge/`): the owner edits `knowledge/uk/`; whoever changes a Ukrainian page writes its translation in `knowledge/en/` in the same commit, at the same relative path, with the same front matter keys (a test requires the same pages in every language). The rules of writing are in `knowledge/uk/README.md`. Prettier does not touch `knowledge/`. A changed article reaches the site and the skill only with a new tag, so tag after an edit that should be published.
 - The copy tool stays general: it must not name any consumer.

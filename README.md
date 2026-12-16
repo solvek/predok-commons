@@ -2,10 +2,10 @@
 
 What the Predok projects share, in the open. Two parts with different rhythms:
 
-| Part             | What                                                                                                                                      | How consumers take it                                                                                                         |
-| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| `src/`, `tools/` | The code library: small plain-ESM modules (no dependencies, Node 20) and the tool that copies them. See [`src/README.md`](src/README.md). | At a version tag: `github:solvek/predok-commons#vX.Y.Z` as a dependency, or copies pulled by `tools/copy.mjs` and a manifest. |
-| `knowledge/`     | The knowledge base of Ukrainian genealogy (the manual for people and agents).                                                             | The newest.                                                                                                                   |
+| Part             | What                                                                                                                                                                                                                       | How consumers take it                                                                                                                              |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/`, `tools/` | The code library: small plain-ESM modules (no dependencies, Node 20) and the tool that copies them. See [`src/README.md`](src/README.md).                                                                                  | At a version tag: `github:solvek/predok-commons#vX.Y.Z` as a dependency, or copies pulled by `tools/copy.mjs` and a manifest.                      |
+| `knowledge/`     | The knowledge base of Ukrainian genealogy (the manual for people and agents): `knowledge/uk` is the source, `knowledge/en` its translation, same paths in both. Rules: [`knowledge/uk/README.md`](knowledge/uk/README.md). | With the package, at a tag: `KNOWLEDGE_DIR` of `@predok/commons/knowledge.mjs`. An article reaches a consumer when the consumer takes the new tag. |
 
 Used by [Predok](https://predok.ai) (the site and the database), the Predok skill plugin
 ([`solvek/predok`](https://github.com/solvek/predok)) and Imennyk
