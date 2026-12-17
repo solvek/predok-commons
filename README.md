@@ -11,6 +11,25 @@ Used by [Predok](https://predok.ai) (the site and the database), the Predok skil
 ([`solvek/predok`](https://github.com/solvek/predok)) and Imennyk
 ([`solvek/imennyk`](https://github.com/solvek/imennyk)).
 
+## One version for all Predok projects
+
+The Predok projects carry one version number, and this repository holds it: the `version` of `package.json`
+and its tag `v<version>`. The components are this repository, the Predok site with its MCP server, the Predok skill
+plugin and Imennyk.
+
+- **A component that is not updated keeps the version it was last released with.** Versions of the components
+  differ until each is updated again.
+- **A component takes the current version here when it is updated**, if that version is greater than its own.
+  If the component was already released with the current version, raise the version here first (a new tag), then
+  take it. So two different releases of one component never share a number.
+- **This repository is a component too:** every change consumers should take raises the version and gets a new tag.
+- **What counts as an update:** for the site, a deploy of new code (commits and loads of data alone do not count);
+  for the plugin and for Imennyk, a new release; for this repository, a new tag.
+- **Which part to raise:** the last one by default (0.8.1 → 0.8.2). The middle one (0.9.0) and the first one (1.0.0)
+  only when the owner confirms it.
+- The version a component takes is its own number; it does not oblige the component to take the code of that tag.
+  Tags are never moved.
+
 ## Use as a dependency
 
 ```json

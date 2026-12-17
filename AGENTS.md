@@ -11,6 +11,11 @@
   private repository and say so.
 - **Releases.** Consumers pin a tag. After a change that consumers should take, bump `version` in `package.json`
   and tag the commit `v<version>` (`git tag v0.2.0 && git push origin v0.2.0`). Tags are never moved.
+- **One version for all Predok projects.** The `version` here is the version of every Predok component (this
+  repository, the site with its MCP server, the plugin, Imennyk). Follow the rules in `README.md`, «One version for
+  all Predok projects»: an updated component takes the current version if it is greater than its own, otherwise the
+  version here is raised first; the last part by default, the middle or first part only with the owner's
+  confirmation.
 - Code, identifiers, comments and commit messages are in English. The knowledge base keeps its own languages.
 - **Knowledge base** (`knowledge/`): the owner edits `knowledge/uk/`; whoever changes a Ukrainian page writes its translation in `knowledge/en/` in the same commit, at the same relative path, with the same front matter keys (a test requires the same pages in every language). The rules of writing are in `knowledge/uk/README.md`. Prettier does not touch `knowledge/`. A changed article reaches the site and the skill only with a new tag, so tag after an edit that should be published.
 - **The manual of the skill** is built from `knowledge/en/` by `tools/manual.mjs` (`src/manual/`); the plugin `solvek/predok` runs it at a pinned tag. A page whose front matter or markers the reader refuses stops the build there, so run `pnpm test` after editing an article.
