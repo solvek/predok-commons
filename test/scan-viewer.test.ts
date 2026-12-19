@@ -16,6 +16,12 @@ import {
 import {
   coreKeys,
   DEFAULT_WIDTH_SHARE,
+  keysDialog,
+  layerBoxes,
+  pictureNotes,
+  scanLabels,
+  sidePanel,
+  viewportHtml,
   familySearchTiles,
   markupSvg,
   pictureHtml,
@@ -550,5 +556,143 @@ describe("the read-only page", () => {
     };
     const html = scanBody(evil, {});
     expect(html).not.toContain("javascript:");
+  });
+});
+
+describe("more of the pieces", () => {
+  it("falls back to Ukrainian for a language it does not speak", () => {
+    expect(scanLabels("de").record).toBe("запис");
+    expect(coreKeys("de")).toEqual(coreKeys("uk"));
+  });
+
+  it("escapes the rows of the help and splits keys into kbd", () => {
+    const html = keysDialog([["Ctrl + <x>", 'a "b"']], "en");
+    expect(html).toContain("<kbd>Ctrl</kbd> + <kbd>&lt;x&gt;</kbd>");
+    expect(html).toContain("<td>a &quot;b&quot;</td>");
+    expect(html).toContain('data-look="plain"');
+    expect(html).toContain("Hot keys");
+  });
+
+  it("builds the viewport with its sizes, selection, arrows and address switch", () => {
+    const html = viewportHtml({
+      width: 30,
+      height: 40,
+      picture: "P",
+      svg: "S",
+      nav: "N",
+      selected: "s<1",
+      share: 0.25,
+    });
+    expect(html).toContain(
+      'data-sw="30" data-sh="40" data-share="0.25" data-sel="s&lt;1"',
+    );
+    expect(html).toContain(
+      '<div class="vp-in" style="width:30px;height:40px">PS</div>',
+    );
+    expect(html).toContain(
+      '<nav class="vp-nav" aria-label="Сусідні скани">N</nav>',
+    );
+    expect(html).not.toContain("data-address");
+    expect(
+      viewportHtml({
+        width: 1,
+        height: 1,
+        picture: "",
+        svg: "",
+        address: false,
+      }),
+    ).toContain('data-address="off"');
+    expect(
+      viewportHtml({ width: 1, height: 1, picture: "", svg: "" }),
+    ).not.toContain("vp-nav");
+  });
+
+  it("builds the panel, the layer boxes and the notes of a failed picture", () => {
+    const html = sidePanel({
+      head: "H",
+      body: "B",
+      attrs: ' data-x="1"',
+      lang: "pl",
+    });
+    expect(html).toContain(
+      '<aside class="g-scan-side" aria-label="Odczytane na skanie" data-x="1">',
+    );
+    expect(html).toContain(
+      '<div class="g-side-head">H<button type="button" class="g-keys-open"',
+    );
+    expect(html).toContain('<div class="g-side-body">B</div>');
+    expect(layerBoxes("en")).toContain('data-layer="word" checked> word');
+    expect(pictureNotes("en")).toContain('class="g-note g-imgfail"');
+    expect(pictureNotes("en")).toContain('class="g-note g-imgpart"');
+  });
+
+  it("puts the extension of a page before the core, and closes no script early", () => {
+    const html = scanScript({ extension: 'window.x = "</script><b>";' });
+    expect(html.match(/<\/script>/g)?.length).toBe(1);
+    expect(html.indexOf("window.x")).toBeLessThan(
+      html.indexOf("The browser core of the scan viewer"),
+    );
+  });
+});
+
+describe("more of the sheet", () => {
+  it("names lists that are not arrays and a segment that is not an object", () => {
+    const sheet = {
+      ...sample(),
+      focus: null,
+      segments: [
+        null,
+        { id: 1, kind: "line", polygon: rect(0, 0, 1, 1), people: {} },
+      ],
+    };
+    expect(checkSheet(sheet)).toEqual([
+      "segments[0] must be an object",
+      "segments[1].people must be an array",
+    ]);
+    expect(checkSheet({ ...sample(), segments: "x" })).toEqual([
+      "segments must be an array",
+    ]);
+    expect(checkSheet([])).toEqual(["the sheet must be an object"]);
+  });
+
+  it("gives a word under a word to their line, and leaves out a word without a line", () => {
+    const sheet: ScanSheet = {
+      version: 1,
+      image: { width: 10, height: 10 },
+      segments: [
+        { id: "l", kind: "line", polygon: rect(0, 0, 1, 0.1), text: "a b" },
+        {
+          id: "w1",
+          kind: "word",
+          parent: "l",
+          polygon: rect(0, 0, 0.1, 0.1),
+          text: "a",
+        },
+        {
+          id: "w2",
+          kind: "word",
+          parent: "w1",
+          polygon: rect(0, 0, 0.05, 0.1),
+          events: [{ ref: "E1", label: "x" }],
+        },
+        { id: "w3", kind: "word", polygon: rect(0.5, 0, 0.6, 0.1) },
+      ],
+    };
+    const [line] = sheetBlocks(sheet);
+    expect(sheetBlocks(sheet)).toHaveLength(1);
+    expect(line?.words.map((w) => w.id)).toEqual(["w1", "w2"]);
+    expect(line?.events.map((e) => e.ref)).toEqual(["E1"]);
+  });
+
+  it("puts a line whose parent is a line on its own", () => {
+    const sheet: ScanSheet = {
+      version: 1,
+      image: { width: 10, height: 10 },
+      segments: [
+        { id: "a", kind: "line", polygon: rect(0, 0, 1, 0.1) },
+        { id: "b", kind: "line", parent: "a", polygon: rect(0, 0.2, 1, 0.3) },
+      ],
+    };
+    expect(sheetBlocks(sheet).map((b) => b.segment.id)).toEqual(["a", "b"]);
   });
 });
