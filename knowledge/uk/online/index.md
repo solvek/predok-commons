@@ -1,7 +1,7 @@
 ---
 title: Онлайн-ресурси для пошуку предків в Україні
 description: "Де шукати оцифровані справи й записи про людей онлайн: Предок, Качиний інспектор, ARCHIUM, FamilySearch, Вікіджерела, бази за темами, каталоги парафій, сайти, закриті з України (VPN) — і в якому порядку їх перебирати."
-updated: 2026-11-23
+updated: 2026-12-19
 status: checked
 see: [online/familysearch, online/people-search, online/openheritage, archives/find-case]
 ---
@@ -43,7 +43,7 @@ see: [online/familysearch, online/people-search, online/openheritage, archives/f
 | Єврейські роди | [JewishGen Ukraine](https://www.jewishgen.org/ukraine/), [JewishGen бази](https://www.jewishgen.org/databases/), [JRI-Poland](https://jri-poland.org/) |
 | Польські архіви й індекси | [Польща](../countries/poland.md) |
 | Дерева | [Rodovid](https://www.rodovid.org), [Geni](https://www.geni.com), [WikiTree](https://www.wikitree.com), [MyHeritage](https://www.myheritage.com.ua), [FamilySearch](familysearch.md#дерево-family-tree) — лише як підказки ([оцінювання доказів](../principles/evidence.md)) |
-| Прізвища | [Люди України](http://ludy.pp.ua/) — де прізвище чи набір прізвищ найпоширеніші; [ridni.org](http://ridni.org/) — поширення прізвища в Україні |
+| Прізвища | [Люди України](http://ludy.pp.ua/) — звідки найімовірніше походить родина, за комбінацією кількох її прізвищ; [ridni.org](http://ridni.org/) — поширення прізвища в Україні |
 | ДНК | [генетична генеалогія](../genetics/index.md) |
 | Місця, карти, довідники | [місця](../places.md) |
 | Інші країни | [генеалогія інших країн](../countries/index.md) |
