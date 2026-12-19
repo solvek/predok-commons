@@ -10,8 +10,11 @@
   database (tests and samples use fictional people); private notes, internal paths and hostnames, private
   instructions of the owner; anything whose public release the owner has not accepted. When in doubt, leave it in the
   private repository and say so.
-- **Releases.** Consumers pin a tag. After a change that consumers should take, bump `version` in `package.json`
-  and tag the commit `v<version>` (`git tag v0.2.0 && git push origin v0.2.0`). Tags are never moved.
+- **Releases.** Consumers pin a tag, and nobody tags by hand (owner's decision, 2026-12-19): after a green CI run on
+  `main`, the Release workflow (`.github/workflows/release.yml`, `tools/release.sh`) raises the last part of
+  `version` in a commit of its own and tags it `v<version>` when `knowledge/`, `src/` or `tools/` changed since the
+  newest tag; a `version` raised by hand above the newest tag (the middle or first part, owner only) is tagged as it
+  is. The site, Imennyk and the plugin take the newest tag by an hourly workflow of their own. Tags are never moved.
 - **One version for all Predok projects.** The `version` here is the version of every Predok component (this
   repository, the site with its MCP server, the plugin, Imennyk). Follow the rules in `README.md`, «One version for
   all Predok projects»: an updated component takes the current version if it is greater than its own, otherwise the

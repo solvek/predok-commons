@@ -20,9 +20,13 @@ plugin and Imennyk.
 - **A component that is not updated keeps the version it was last released with.** Versions of the components
   differ until each is updated again.
 - **A component takes the current version here when it is updated**, if that version is greater than its own.
-  If the component was already released with the current version, raise the version here first (a new tag), then
-  take it. So two different releases of one component never share a number.
+  If the component was already released with the current version, raise the version here first (push a commit that
+  raises `version` in `package.json`; the Release workflow tags it), then take it. So two different releases of one
+  component never share a number.
 - **This repository is a component too:** every change consumers should take raises the version and gets a new tag.
+  Nobody does it by hand: after a green CI run on `main`, the Release workflow (`tools/release.sh`) raises the last
+  part and tags the commit when `knowledge/`, `src/` or `tools/` changed since the newest tag, and tags a version
+  raised by hand as it is. The site, Imennyk and the plugin take the newest tag by an hourly workflow.
 - **What counts as an update:** for the site, a deploy of new code (commits and loads of data alone do not count);
   for the plugin and for Imennyk, a new release; for this repository, a new tag.
 - **Which part to raise:** the last one by default (0.8.1 → 0.8.2). The middle one (0.9.0) and the first one (1.0.0)

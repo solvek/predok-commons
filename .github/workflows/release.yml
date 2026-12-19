@@ -1,0 +1,44 @@
+# Releases a version after a green CI run on main: consumers (the site, Imennyk, the plugin) pin a tag, and they poll
+# for a newer one every hour, so nobody has to tag by hand (owner's decision, 2026-12-19).
+#
+# - If `version` in package.json is greater than the newest v* tag (the owner raised the middle or the first part,
+#   or raised it by hand), the tested commit is tagged v<version> as it is.
+# - Otherwise, if the tested commit changes knowledge/, src/ or tools/ since the newest tag, the last part of the
+#   version is raised in a commit of its own, and that commit is tagged.
+# - Otherwise nothing happens.
+#
+# It acts only when main still points at the commit CI tested; a newer push gets its own CI run and its own release.
+# A push and a tag made with GITHUB_TOKEN start no workflow, so the version commit does not start CI or this
+# workflow again. The middle and the first part of the version are raised only by the owner, as before.
+name: Release
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  tag:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Tag a new version when the tested commit needs one
+        env:
+          TESTED: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: ./tools/release.sh "$TESTED"
