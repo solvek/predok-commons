@@ -233,12 +233,13 @@ export function familySearchTiles(apid) {
 }
 
 /**
- * The picture of a scan: an image (`src`, an http(s) or data:image address), deep-zoom tiles (`tiles`: the address up
+ * The picture of a scan: an image (`src`, an http(s) or data:image address or a path of the same site), deep-zoom tiles (`tiles`: the address up
  * to the level, and the level), or a blank sheet. Always the element `.g-pic` the filters of the look apply to.
  */
 export function pictureHtml({ src, tiles, level, width, height, alt = "" }) {
   const size = `width:${String(width)}px;height:${String(height)}px`;
-  if (typeof src === "string" && /^(https?:|data:image\/)/i.test(src))
+  // An http(s) or data:image address, or a path on the same site (not «//host»).
+  if (typeof src === "string" && /^(https?:|data:image\/|\/(?!\/))/i.test(src))
     return `<img class="g-pic" src="${esc(src)}" width="${String(width)}" height="${String(height)}" alt="${esc(alt)}" draggable="false">`;
   if (typeof tiles === "string" && /^https:\/\//.test(tiles))
     return `<div class="g-pic g-tiles" style="${size}" data-tiles="${esc(tiles)}"${level ? ` data-level="${String(level)}"` : ""}></div>`;

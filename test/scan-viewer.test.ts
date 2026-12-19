@@ -429,6 +429,12 @@ describe("the pieces of a page", () => {
     expect(
       pictureHtml({ src: "javascript:x", width: 10, height: 20 }),
     ).toContain("g-blank");
+    expect(
+      pictureHtml({ src: "/c/case/raw/1.jpg", width: 10, height: 20 }),
+    ).toContain('src="/c/case/raw/1.jpg"');
+    expect(
+      pictureHtml({ src: "//evil.example/1.jpg", width: 10, height: 20 }),
+    ).toContain("g-blank");
     const tiles = familySearchTiles("3:1:3QHN-T7BW-4F4S-1");
     expect(tiles).toBe(
       "https://sg30p0.familysearch.org/service/records/storage/deepzoomcloud/dz/v1/apid:3:1:3QHN-T7BW-4F4S-1/image_files/",
