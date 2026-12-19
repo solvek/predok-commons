@@ -9,4 +9,4 @@ export const KNOWLEDGE_DIR = fileURLToPath(
 );
 
 /** The languages the knowledge base is written in; the first is the source. */
-export const KNOWLEDGE_LANGUAGES = ["uk", "en"];
+export const KNOWLEDGE_LANGUAGES = ["uk", "en", "pl"];
