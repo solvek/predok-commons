@@ -2,6 +2,7 @@
 
 - Work and commit directly on `main`; do not create branches or pull requests unless the owner asks.
 - Before every commit: `pnpm typecheck`, `pnpm lint`, `pnpm test` pass.
+- **New code comes with good tests.** Every new module or change of behaviour in `src/` and `tools/` gets tests in `test/` in the same commit: each exported function, its edge cases and refusals, and for a browser script its behaviour in a DOM (not only that it parses). Code moved here from another repository brings its tests with it. Older modules without tests are covered when the owner asks.
 - **What belongs here.** Code that is the same thing in two or more of the Predok projects and moves without a
   change of behaviour (`src/`, plain ESM, no dependencies, Node 20, a `.d.mts` next to each module), the copy tool
   (`tools/`), and the open knowledge base (`knowledge/`).
