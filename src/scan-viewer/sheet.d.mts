@@ -1,4 +1,6 @@
 export const SHEET_VERSION: 1;
+/** A folder relative to the page: no scheme, no leading slash, no «..», ends with «/». */
+export function isRelative(value: unknown): boolean;
 
 export type SegmentKind = "record" | "line" | "word";
 
@@ -45,6 +47,8 @@ export interface ScanSheet {
     readonly md5?: string;
     readonly src?: string;
     readonly familysearch?: string;
+    /** Deep-zoom tiles in a folder next to the page: `base` such as "tiles/", holding `<level>/<c>_<r>.jpg`. */
+    readonly tiles?: { readonly base: string; readonly level: number };
   };
   readonly segments: readonly SheetSegment[];
   readonly focus?: string | number | null;

@@ -12,7 +12,9 @@
 //   image: { width, height,              pixels of the image the markup counts from
 //            md5?: string,
 //            src?: string,               an http(s) or data:image address of the image itself
-//            familysearch?: string },    or the id of a FamilySearch image (3:1:…) for its deep-zoom tiles
+//            familysearch?: string,      or the id of a FamilySearch image (3:1:…) for its deep-zoom tiles
+//            tiles?: { base, level } },  or deep-zoom tiles next to the page: `base` a relative folder ("tiles/")
+//                                        holding <level>/<column>_<row>.jpg (familysearch.mjs downloads them)
 //   segments: [{ id, kind: "record"|"line"|"word", parent?: id,
 //                polygon: [x, y, x, y, …] (fractions 0–1 of the image, at least three points),
 //                text?: string,
@@ -29,6 +31,12 @@ export const SHEET_VERSION = 1;
 const KINDS = new Set(["record", "line", "word"]);
 
 const isHttp = (v) => typeof v === "string" && /^https?:\/\//i.test(v);
+
+/** A folder relative to the page: no scheme, no leading slash, no «..», ends with «/». */
+export const isRelative = (v) =>
+  typeof v === "string" &&
+  /^[A-Za-z0-9._-][A-Za-z0-9._/-]*\/$/.test(v) &&
+  !v.split("/").includes("..");
 
 /** The problems of a sheet as short texts; empty when it can be shown. */
 export function checkSheet(sheet) {
@@ -60,6 +68,19 @@ export function checkSheet(sheet) {
       problems.push(
         "image.familysearch must be the id of a FamilySearch image",
       );
+    if (image.tiles !== undefined) {
+      const t = image.tiles;
+      if (
+        t === null ||
+        typeof t !== "object" ||
+        !isRelative(t.base) ||
+        !Number.isInteger(t.level) ||
+        t.level < 0
+      )
+        problems.push(
+          "image.tiles must be { base: a relative folder, level: an integer }",
+        );
+    }
   }
   for (const key of ["original"])
     if (sheet[key] !== undefined && !isHttp(sheet[key]))

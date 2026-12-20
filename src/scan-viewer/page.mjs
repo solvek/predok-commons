@@ -161,11 +161,20 @@ export function scanBody(sheet, { lang = "uk", address = true } = {}) {
   const labels = scanLabels(lang);
   const { width, height } = sheet.image;
   const fs = sheet.image.familysearch;
+  const local = sheet.image.src === undefined ? sheet.image.tiles : undefined;
   const tiles =
-    sheet.image.src === undefined && fs !== undefined
-      ? familySearchTiles(fs)
-      : undefined;
-  const picture = pictureHtml({ src: sheet.image.src, tiles, width, height });
+    local !== undefined
+      ? local.base
+      : sheet.image.src === undefined && fs !== undefined
+        ? familySearchTiles(fs)
+        : undefined;
+  const picture = pictureHtml({
+    src: sheet.image.src,
+    tiles,
+    level: local?.level,
+    width,
+    height,
+  });
   const titles = (s) =>
     `${labels[s.kind] ?? s.kind}${typeof s.text === "string" && s.text !== "" ? `: ${s.text}` : ""}`;
   const svg = markupSvg(
@@ -199,7 +208,7 @@ export function scanBody(sheet, { lang = "uk", address = true } = {}) {
     httpOrNull(sheet.original) === null ? "" : out(t.open, sheet.original),
   ].filter((part) => part !== "");
   const failed =
-    tiles === undefined
+    tiles === undefined || local !== undefined
       ? pictureNotes(lang)
       : `<p class="g-note g-imgfail">${esc(t.fsFailed)}</p><p class="g-note g-imgpart">${esc(labels.imgPartial)}</p>`;
   const blank =

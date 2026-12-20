@@ -233,15 +233,20 @@ export function familySearchTiles(apid) {
 }
 
 /**
- * The picture of a scan: an image (`src`, an http(s) or data:image address or a path of the same site), deep-zoom tiles (`tiles`: the address up
- * to the level, and the level), or a blank sheet. Always the element `.g-pic` the filters of the look apply to.
+ * The picture of a scan: an image (`src`, an http(s) or data:image address or a path of the same site), deep-zoom tiles (`tiles`: the https address
+ * up to the level or a relative folder next to the page, and the level), or a blank sheet. Always the element `.g-pic` the filters of the look apply to.
  */
 export function pictureHtml({ src, tiles, level, width, height, alt = "" }) {
   const size = `width:${String(width)}px;height:${String(height)}px`;
   // An http(s) or data:image address, or a path on the same site (not «//host»).
   if (typeof src === "string" && /^(https?:|data:image\/|\/(?!\/))/i.test(src))
     return `<img class="g-pic" src="${esc(src)}" width="${String(width)}" height="${String(height)}" alt="${esc(alt)}" draggable="false">`;
-  if (typeof tiles === "string" && /^https:\/\//.test(tiles))
+  // Tiles at an https address, or in a folder next to the page (relative: no scheme, no «//», no «..»).
+  const relative =
+    typeof tiles === "string" &&
+    /^[A-Za-z0-9._-][A-Za-z0-9._/-]*\/$/.test(tiles) &&
+    !tiles.split("/").includes("..");
+  if (typeof tiles === "string" && (/^https:\/\//.test(tiles) || relative))
     return `<div class="g-pic g-tiles" style="${size}" data-tiles="${esc(tiles)}"${level ? ` data-level="${String(level)}"` : ""}></div>`;
   return `<div class="g-pic g-blank" style="${size}"></div>`;
 }
