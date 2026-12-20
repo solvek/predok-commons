@@ -73,7 +73,9 @@ export function parseArgs(argv) {
  * `fetch`, `write(path, bytes)`, `mkdir(path)` and what `downloadTiles` takes (`WebSocket`, `sleep`).
  */
 export async function makeLocalViewer(options, deps) {
-  const address = `${options.origin}/e/${options.citation.toLowerCase()}/scan.json`;
+  // The labels of events and ties come in the language of the address; Ukrainian has no prefix.
+  const prefix = options.lang === "uk" ? "" : `/${options.lang}`;
+  const address = `${options.origin}${prefix}/e/${options.citation.toLowerCase()}/scan.json`;
   const answer = await deps.fetch(address, {
     headers: { accept: "application/json" },
   });

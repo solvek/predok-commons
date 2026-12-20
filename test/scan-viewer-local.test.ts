@@ -420,6 +420,16 @@ describe("makeLocalViewer", () => {
     );
   });
 
+  it("asks for the sheet in the language of the page", async () => {
+    const s = server(SHEET);
+    await makeLocalViewer(
+      parseArgs(["C7", "--out", "/tmp/z", "--lang", "en", "--no-download"]),
+      s.deps,
+    );
+    expect(s.asked).toEqual(["https://predok.ai/en/e/c7/scan.json"]);
+    expect(s.files.get("/tmp/z/index.html")).toContain('<html lang="en">');
+  });
+
   it("does not download with --no-download", async () => {
     const s = server(SHEET);
     const result = await makeLocalViewer(
