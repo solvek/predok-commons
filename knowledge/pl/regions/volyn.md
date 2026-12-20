@@ -27,7 +27,7 @@ Do 1917 roku — Imperium Rosyjskie: gubernie (wołyńska, częściowo kijowska 
 
 | Archiwum | Co przechowuje |
 | --- | --- |
-| Archiwum Państwowe Obwodu Wołyńskiego (Łuck) | zespół 35 „Wołyński Konsystorz Duchowny”; wydało katalog ksiąg metrykalnych (2009) i [uzupełnienie do niego](https://volyn.archives.gov.ua/Publicat/Dopovnennya_Kat_metr.pdf) |
+| Archiwum Państwowe Obwodu Wołyńskiego (Łuck) | zespół 35 „Wołyński Konsystorz Duchowny”; wydało katalog ksiąg metrykalnych (2009) i [uzupełnienie do niego](https://resource.history.org.ua/item/0015585) |
 | Archiwum Państwowe Obwodu Rówieńskiego | [katalog ksiąg metrykalnych (2024)](https://rv.archives.gov.ua/upload/2024/September/azlMc2F2czFBeHZicWc9PQ.docx) według powiatów łuckiego, krzemienieckiego, dubieńskiego, ostrogskiego i księgi konsystorza; nieoficjalna [mapa ksiąg metrykalnych](https://daro-metric-map.pages.dev/) |
 | Archiwum Państwowe Obwodu Żytomierskiego | księgi Żytomierszczyzny; [kolekcja FamilySearch „Zhytomyr, 1795–1916”](https://www.familysearch.org/search/collection/5000561) |
 | CDIAL (Lwów) | część ksiąg katolickich i prawosławnych ([zespoły](../archives/index.md#gdzie-leżą-księgi-metrykalne)) |

@@ -51,8 +51,8 @@ Tomy czernihowskie obejmują nie tylko metryki: t. 10, ks. 1 to głównie listy 
 | Archiwum Państwowe Obwodu Odeskiego | Katalog zbiorczy ksiąg metrykalnych, z. 1 (1797–1939): cerkwie m. Odessy | 2011 | [PDF](https://archive.od.gov.ua/wp-content/uploads/2024/09/2011_katalog-1.pdf) |
 | Archiwum Państwowe Obwodu Odeskiego | Z. 2: parafie prawosławne (1852–1922) | 2015 | [PDF](https://archive.od.gov.ua/wp-content/old-files/PUBLIC/books/2015_katalog-2.pdf) |
 | Archiwum Państwowe Obwodu Odeskiego | Z. 3 (1869–1944): parafie i primării | 2026 | [PDF](https://archive.od.gov.ua/wp-content/uploads/2026/04/zvedenyj-katalog_vyp.-3.pdf) |
-| Archiwum Państwowe Obwodu Wołyńskiego | Katalog ksiąg metrykalnych (1600–1933) | 2009 | [PDF](https://volyn.archives.gov.ua/Publicat/Kat_metr.pdf) |
-| Archiwum Państwowe Obwodu Wołyńskiego | Uzupełnienie: wpływy z lat 2010–2020, głównie księgi z lat 1934–1943 | ok. 2021 | [PDF](https://volyn.archives.gov.ua/Publicat/Dopovnennya_Kat_metr.pdf) |
+| Archiwum Państwowe Obwodu Wołyńskiego | Katalog ksiąg metrykalnych (1600–1933) | 2009 | [PDF](https://resource.history.org.ua/item/0008866) |
+| Archiwum Państwowe Obwodu Wołyńskiego | Uzupełnienie: wpływy z lat 2010–2020, głównie księgi z lat 1934–1943 | ok. 2021 | [PDF](https://resource.history.org.ua/item/0015585) |
 
 CDIAL aktualizuje swoje katalogi niemal co roku: przed pracą sprawdź, czy na [stronie archiwum](https://tsdial.archives.gov.ua) nie ma nowszego wydania. Dla obwodu odeskiego własne katalogi archiwum są nowsze niż t. 4 Katalogu zbiorczego; dla wołyńskiego — katalog archiwum z uzupełnieniem jest nowszy niż t. 1.
 
