@@ -1,7 +1,7 @@
 ---
 title: Confidence fan chart
 description: "How to see on one chart which branches of a family tree are proved and which are weak: what the fan chart shows, its rules, the data it needs and its limits."
-updated: 2026-12-11
+updated: 2026-12-21
 status: checked
 see: [principles/evidence, principles/proof-standard]
 ---
@@ -11,7 +11,7 @@ see: [principles/evidence, principles/proof-standard]
 Levels and states are written in separate assertions, but text and tables do not show the picture of the whole tree: where the weak branches are, what inherits weakness from the link below, where to direct the next search. That picture is given by a **fan chart of ancestors**: a sector is one person, the colour is the level of their link to the child or their state, the percentage is the result of [weighing the versions](../hypotheses.md#weighing-the-versions). The chart proves nothing: it shows only what the researcher has recorded, so an empty or careless assertion gives a misleading colour.
 
 <!-- human -->
-Below is an example on a fictional family tree: the names, dates, notes and records are invented, while the shape of the tree, most of the levels and the two forks (one of them weighed) come from a real piece of research; two conjecture branches are added for completeness. Hover over a person to see the tooltip; click to make them the centre and see the records about them in the "Sources" panel; switch the view to "Square" and the candidates on a fork.
+Below is an example on a fictional family tree: the names, dates, notes and records are invented, while the shape of the tree, most of the levels and the two forks (one of them weighed) come from a real piece of research; two conjecture branches are added for completeness. Hover over a person to see the tooltip; click to make them the centre and see the records about them in the "Sources" panel; switch the view to "Square" or "Pedigree" and the candidates on a fork.
 
 [Open the example on a full page](/demo/confidence-chart)
 <!-- /human -->
@@ -30,7 +30,7 @@ Below is an example on a fictional family tree: the names, dates, notes and reco
 3. **Probability of a version.** If the versions are weighed, the percentage stands on the candidate's button, in the sectors of their parents and in the tooltip, with the range and the date of the weighing ("64% (range 26–90%), weighed 2026-11-27"). The colour stays the colour of the level: the percentage does not raise it.
 4. **Life years** under the name, full dates in the tooltip. An approximate year is marked "~".
 5. **Navigation.** A click on a person makes them the centre: the chart is redrawn from them, and chains and counters are recalculated. Five generations from the centre are shown; the centre and the view are written into the page address, so a person can be linked to directly.
-6. **Two views.** The fan gives the picture of the whole tree at a glance. In deep generations its sectors are narrow and the text is turned, so there is a second view, the **square**: generations in columns from left to right, the father's line at the top, the mother's at the bottom, a name and life years in each cell. It suits the fifth generation and beyond and long names better; everything else (centre, forks, percentages, tooltips, counters) works the same.
+6. **Three views.** The fan gives the picture of the whole tree at a glance. In deep generations its sectors are narrow and the text is turned, so there is a second view, the **square**: generations in columns from left to right, the father's line at the top, the mother's at the bottom, a name and life years in each cell. It suits the fifth generation and beyond and long names better. The third view is the **pedigree** (pedigree chart): the same columns, but each person is a box of their own joined by lines to the child. The colour of the box is the level, as in the other views, while the line to a father or mother shows the link to the child by itself: solid when confirmed or probable (thicker when confirmed), dashed for a conjecture, dotted with no assertion, the colour of a state for a conflict or an ambiguity. So in the "chain to the centre" mode it shows at once the weakest link of the path (the box) and the person's own link (the line). Everything else (centre, forks, percentages, tooltips, counters) works the same in every view.
 7. **Sector tooltip**: a shortened note of the assertion (what the link rests on), the level and the state, the weakest link of the chain, the other candidates.
 
 ## Rules
@@ -61,6 +61,6 @@ Ready scripts (Node) are in the [plugin for agents](https://github.com/solvek/pr
 - A fork inside an alternative branch is not expanded: that branch shows only its main version. The same pair of ancestors in two branches is drawn as two separate sectors with no mark that they are the same people.
 - The colour of a state replaces the colour of the level: a "conjecture" with a conflict looks the same as a "probable" with a conflict, and the difference shows only in the tooltip.
 - A candidate's own date is now tied only to the first alternative of the person; three or more candidates with different dates need an explicit tie of the date to the option.
-- The square was tried on five to six columns; from the seventh generation on it is tall, and the page has to be scrolled.
+- The square and the pedigree were tried on five to six columns; from the seventh generation on they are tall, and the page has to be scrolled.
 - The palette was not checked against a colour-blindness simulation: telling the levels apart rests only on the lightness changing in one direction.
 - Tried on one tree (Galician metric books, up to seven generations) and two forks of two candidates each.
