@@ -67,7 +67,7 @@ html.app #ev{position:static;max-height:none}
 <div class="nav" id="nav"></div>
 <div class="layout" id="layout"><div>
 <div class="bar">
-<div class="seg" role="group" id="views"><button class="on" id="vFan" onclick="setView('fan')"></button><button id="vSq" onclick="setView('sq')"></button><button id="vTree" onclick="setView('tree')"></button></div>
+<div class="seg" role="group" id="views"><button class="on" id="vFan" onclick="setView('fan')"></button><button id="vTree" onclick="setView('tree')"></button><button id="vSq" onclick="setView('sq')"></button></div>
 <button class="on" id="bChain" onclick="setMode('chain')"></button>
 <button id="bLink" onclick="setMode('link')"></button>
 <div class="kpis" id="kpis"></div>
@@ -133,7 +133,8 @@ function yr(s){if(!s)return'';const m=String(s).match(/\d{4}/);return m?(/^\d/.t
 function years(p){const b=yr(p.b),d=yr(p.d);return b||d?(b||'?')+'–'+d:''}
 function dmy(s){s=String(s);if(/^\d/.test(s))return s.split('-').reverse().join('.');const y=s.match(/\d{4}/g)||[];return T.about+' '+y.join('/')}
 function label(par,x,y,rot,lines,size,ink,w,sub){const g=el('g',{transform:`translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${rot.toFixed(1)})`},par);const h=size+2,n=lines.length+(sub?1:0),o=-(n-1)*h/2;lines.forEach((s,i)=>{const t=el('text',{x:0,y:o+i*h,'text-anchor':'middle','dominant-baseline':'central',style:`fill:${ink};font-size:${size}px;font-weight:${w}`},g);t.textContent=s});if(sub){const t=el('text',{x:0,y:o+lines.length*h,'text-anchor':'middle','dominant-baseline':'central',style:`fill:${ink};font-size:${size-2}px;font-weight:400;opacity:.8;font-variant-numeric:tabular-nums`},g);t.textContent=sub}}
-const VIEWS={fan:'vFan',sq:'vSq',tree:'vTree'};
+// `sq` is the rectangle: the id was kept when it was renamed from the square, so old links still open it.
+const VIEWS={fan:'vFan',tree:'vTree',sq:'vSq'};
 function render(){build();for(const v in VIEWS)document.getElementById(v).innerHTML='';
 if(view==='sq')renderSq();else if(view==='tree')renderTree();else renderFan();
 head();kpis();legend();forks();evidence()}

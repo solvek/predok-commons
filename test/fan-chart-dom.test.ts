@@ -1,4 +1,4 @@
-// The fan chart page run in a DOM: its three views (fan, square, pedigree), the view kept in the address, and what the
+// The fan chart page run in a DOM: its three views (fan, pedigree, rectangle), the view kept in the address, and what the
 // pedigree draws (a box per person, a line from each child to each parent that shows the link by itself). jsdom has no
 // layout, so what is checked is the drawn SVG, not its look. Fictional data (fan-chart-sample.json).
 import { readFileSync } from "node:fs";
@@ -49,8 +49,8 @@ describe("views", () => {
     const buttons = [...d.querySelectorAll("#views button")];
     expect(buttons.map((b) => b.textContent)).toEqual([
       "Fan",
-      "Square",
       "Pedigree",
+      "Rectangle",
     ]);
     expect(d.getElementById("vFan")?.classList.contains("on")).toBe(true);
     expect(d.querySelectorAll("#fan g.w")).toHaveLength(7);
