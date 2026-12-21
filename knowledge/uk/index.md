@@ -47,6 +47,60 @@ status: checked
 
 ## Розділи
 
+<!-- human -->
+1. [Розпитування родичів і домашні документи](interviews.md)
+2. [Метод дослідження](principles/index.md)
+   - [Стандарт генеалогічної достовірності](principles/proof-standard/index.md)
+   - [Оцінювання доказів і рівні достовірності](principles/evidence.md)
+   - [Тезки й ідентифікація осіб](principles/identity.md)
+   - [Гіпотези й суперечності](principles/hypotheses.md)
+   - [Журнал пошуків і негативні результати](principles/research-log.md)
+   - [Пошукові стратегії за ситуаціями](principles/strategies.md)
+   - [Приклад: батьки предка](principles/case-parents.md)
+   - [Приклад: тезки в одній парафії](principles/case-namesakes.md)
+3. [Джерела](sources/index.md)
+   - [Метричні книги](sources/metric-books.md)
+   - [Сповідні розписи](sources/confession-lists.md)
+   - [Ревізькі казки](sources/revision-lists.md)
+   - [Клірові відомості](sources/clergy-registers.md)
+   - [Переписи й списки мешканців](sources/censuses.md)
+   - [Військові документи](sources/military.md)
+   - [Майнові й судові документи](sources/property-court.md)
+   - [Періодика, шематизми, адресні книги](sources/periodicals-schematisms.md)
+   - [Цивільна реєстрація](sources/civil-registration.md)
+   - [Інші документи](sources/other-documents.md)
+4. [Архіви, шифри й запити](archives/index.md)
+   - [Пошук справ для села, парафії, церкви](archives/find-case.md)
+   - [Каталоги метричних книг](archives/metric-catalogs.md)
+5. [Онлайн-ресурси](online/index.md)
+   - [FamilySearch](online/familysearch.md)
+   - [OpenHeritage: місця, мапи, збереженість книг](online/openheritage.md)
+   - [Пошук людей у базах даних](online/people-search.md)
+   - [Читання рукописних сканів із ШІ](reading-scans.md)
+6. [Місця, населені пункти, зміни кордонів](places.md)
+   - [Регіональні огляди](regions/index.md)
+     - [Волинь](regions/volyn.md)
+     - [Галичина](regions/galicia.md)
+     - [Буковина](regions/bukovyna.md)
+     - [Закарпаття](regions/zakarpattia.md)
+     - [Бессарабія](regions/bessarabia.md)
+     - [Центр і Південь](regions/center-south.md)
+   - [Генеалогічні регіони](areas/index.md)
+     - [Володимирський повіт](areas/volodymyr-povit.md)
+     - [Кам'янка Волоська](areas/kamianka-voloska.md)
+7. [Генеалогія інших країн](countries/index.md)
+   - [Польща](countries/poland.md)
+   - [Емігранти: як знайти село походження](countries/emigrants.md)
+8. [Генетична генеалогія](genetics/index.md)
+   - [Збіги й сегменти](genetics/matches.md)
+9. [Як допомагає Предок](predok.md)
+   - [Як проіндексувати справу для Предка](indexing.md)
+10. [Інструменти дослідника](tools/index.md)
+    - [Браузер Chrome для агентів](tools/chrome.md)
+    - [GLX — родовий архів у файлах](tools/glx.md)
+    - [git і GitHub для збереження дослідження](tools/git.md)
+<!-- /human -->
+<!-- agents -->
 1. [Розпитування родичів і домашні документи](interviews.md)
 2. [Метод дослідження](principles/index.md): [стандарт генеалогічної достовірності](principles/proof-standard/index.md) · [оцінювання доказів і рівні достовірності](principles/evidence.md) · [тезки й ідентифікація осіб](principles/identity.md) · [гіпотези й суперечності](principles/hypotheses.md) · [журнал пошуків і негативні результати](principles/research-log.md) · [пошукові стратегії за ситуаціями](principles/strategies.md) · [приклад: батьки предка](principles/case-parents.md) · [приклад: тезки в одній парафії](principles/case-namesakes.md)
 3. [Джерела](sources/index.md): [метричні книги](sources/metric-books.md) · [сповідні розписи](sources/confession-lists.md) · [ревізькі казки](sources/revision-lists.md) · [клірові відомості](sources/clergy-registers.md) · [переписи й списки мешканців](sources/censuses.md) · [військові документи](sources/military.md) · [майнові й судові документи](sources/property-court.md) · [періодика, шематизми, адресні книги](sources/periodicals-schematisms.md) · [цивільна реєстрація](sources/civil-registration.md) · [інші документи](sources/other-documents.md)
@@ -58,7 +112,6 @@ status: checked
 9. [Як допомагає Предок](predok.md) · [як проіндексувати справу для Предка](indexing.md)
 10. [Інструменти дослідника](tools/index.md): [браузер Chrome для агентів](tools/chrome.md) · [GLX — родовий архів у файлах](tools/glx.md) · [git і GitHub для збереження дослідження](tools/git.md)
 
-<!-- agents -->
 ## Для агентів
 
 Ви — консультант людини, яка досліджує родовід. Ваше завдання — не лише відповісти на запитання, а й вести дослідження: підказувати, що й де шукати, як оцінити знайдене і яким має бути наступний крок.
