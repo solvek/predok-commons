@@ -47,6 +47,60 @@ A family is assembled piece by piece from different documents: metric books, con
 
 ## Sections
 
+<!-- human -->
+1. [Interviewing relatives and home documents](interviews.md)
+2. [Research method](principles/index.md)
+   - [Genealogical proof standard](principles/proof-standard/index.md)
+   - [Evaluating evidence and confidence levels](principles/evidence.md)
+   - [Namesakes and identifying persons](principles/identity.md)
+   - [Hypotheses and conflicts](principles/hypotheses.md)
+   - [Research log and negative results](principles/research-log.md)
+   - [Search strategies by situation](principles/strategies.md)
+   - [Example: an ancestor's parents](principles/case-parents.md)
+   - [Example: namesakes in one parish](principles/case-namesakes.md)
+3. [Sources](sources/index.md)
+   - [Metric books](sources/metric-books.md)
+   - [Confession lists](sources/confession-lists.md)
+   - [Revision lists](sources/revision-lists.md)
+   - [Clergy returns](sources/clergy-registers.md)
+   - [Censuses and lists of residents](sources/censuses.md)
+   - [Military records](sources/military.md)
+   - [Property and court records](sources/property-court.md)
+   - [Periodicals, schematisms, address books](sources/periodicals-schematisms.md)
+   - [Civil registration](sources/civil-registration.md)
+   - [Other documents](sources/other-documents.md)
+4. [Archives, call numbers and requests](archives/index.md)
+   - [Finding files for a village, parish, church](archives/find-case.md)
+   - [Catalogues of metric books](archives/metric-catalogs.md)
+5. [Online resources](online/index.md)
+   - [FamilySearch](online/familysearch.md)
+   - [OpenHeritage: places, maps, register coverage](online/openheritage.md)
+   - [Searching people in databases](online/people-search.md)
+   - [Reading handwritten scans with AI](reading-scans.md)
+6. [Places, settlements, border changes](places.md)
+   - [Regional overviews](regions/index.md)
+     - [Volyn](regions/volyn.md)
+     - [Galicia](regions/galicia.md)
+     - [Bukovyna](regions/bukovyna.md)
+     - [Zakarpattia](regions/zakarpattia.md)
+     - [Bessarabia](regions/bessarabia.md)
+     - [Centre and South](regions/center-south.md)
+   - [Genealogical areas](areas/index.md)
+     - [Volodymyr povit](areas/volodymyr-povit.md)
+     - [Kamianka Voloska](areas/kamianka-voloska.md)
+7. [Genealogy of other countries](countries/index.md)
+   - [Poland](countries/poland.md)
+   - [Emigrants: finding the home village](countries/emigrants.md)
+8. [Genetic genealogy](genetics/index.md)
+   - [Matches and segments](genetics/matches.md)
+9. [How Predok helps](predok.md)
+   - [How to index a case for Predok](indexing.md)
+10. [Researcher's tools](tools/index.md)
+    - [The Chrome browser for agents](tools/chrome.md)
+    - [GLX — a family archive in files](tools/glx.md)
+    - [git and GitHub to keep research](tools/git.md)
+<!-- /human -->
+<!-- agents -->
 1. [Interviewing relatives and home documents](interviews.md)
 2. [Research method](principles/index.md): [genealogical proof standard](principles/proof-standard/index.md) · [evaluating evidence and confidence levels](principles/evidence.md) · [namesakes and identifying persons](principles/identity.md) · [hypotheses and conflicts](principles/hypotheses.md) · [research log and negative results](principles/research-log.md) · [search strategies by situation](principles/strategies.md) · [example: an ancestor's parents](principles/case-parents.md) · [example: namesakes in one parish](principles/case-namesakes.md)
 3. [Sources](sources/index.md): [metric books](sources/metric-books.md) · [confession lists](sources/confession-lists.md) · [revision lists](sources/revision-lists.md) · [clergy returns](sources/clergy-registers.md) · [censuses and lists of residents](sources/censuses.md) · [military records](sources/military.md) · [property and court records](sources/property-court.md) · [periodicals, schematisms, address books](sources/periodicals-schematisms.md) · [civil registration](sources/civil-registration.md) · [other documents](sources/other-documents.md)
@@ -58,7 +112,6 @@ A family is assembled piece by piece from different documents: metric books, con
 9. [How Predok helps](predok.md) · [how to index a case for Predok](indexing.md)
 10. [Researcher's tools](tools/index.md): [the Chrome browser for agents](tools/chrome.md) · [GLX — a family archive in files](tools/glx.md) · [git and GitHub to keep research](tools/git.md)
 
-<!-- agents -->
 ## For agents
 
 You are the consultant of a person researching their family. Your task is not only to answer a question but to lead the research: suggest what to look for and where, how to evaluate what was found and what the next step should be.

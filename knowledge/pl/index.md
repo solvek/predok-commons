@@ -47,6 +47,60 @@ Rodzinę składa się z kawałków z różnych dokumentów: ksiąg metrykalnych,
 
 ## Działy
 
+<!-- human -->
+1. [Wywiady z krewnymi i dokumenty domowe](interviews.md)
+2. [Metoda badawcza](principles/index.md)
+   - [Genealogiczny standard dowodu](principles/proof-standard/index.md)
+   - [Ocena dowodów i poziomy wiarygodności](principles/evidence.md)
+   - [Imiennicy i identyfikacja osób](principles/identity.md)
+   - [Hipotezy i sprzeczności](principles/hypotheses.md)
+   - [Dziennik poszukiwań i wyniki negatywne](principles/research-log.md)
+   - [Strategie poszukiwań według sytuacji](principles/strategies.md)
+   - [Przykład: rodzice przodka](principles/case-parents.md)
+   - [Przykład: imiennicy w jednej parafii](principles/case-namesakes.md)
+3. [Źródła](sources/index.md)
+   - [Księgi metrykalne](sources/metric-books.md)
+   - [Spisy spowiedzi](sources/confession-lists.md)
+   - [Skazki rewizyjne](sources/revision-lists.md)
+   - [Wykazy duchowieństwa](sources/clergy-registers.md)
+   - [Spisy ludności i listy mieszkańców](sources/censuses.md)
+   - [Dokumenty wojskowe](sources/military.md)
+   - [Dokumenty majątkowe i sądowe](sources/property-court.md)
+   - [Prasa, schematyzmy, księgi adresowe](sources/periodicals-schematisms.md)
+   - [Rejestracja stanu cywilnego](sources/civil-registration.md)
+   - [Inne dokumenty](sources/other-documents.md)
+4. [Archiwa, sygnatury i kwerendy](archives/index.md)
+   - [Wyszukiwanie spraw dla wsi, parafii, cerkwi](archives/find-case.md)
+   - [Katalogi ksiąg metrykalnych](archives/metric-catalogs.md)
+5. [Zasoby online](online/index.md)
+   - [FamilySearch](online/familysearch.md)
+   - [OpenHeritage: miejscowości, mapy, zachowane księgi](online/openheritage.md)
+   - [Wyszukiwanie ludzi w bazach danych](online/people-search.md)
+   - [Odczytywanie rękopiśmiennych skanów z AI](reading-scans.md)
+6. [Miejscowości, osady, zmiany granic](places.md)
+   - [Przeglądy regionalne](regions/index.md)
+     - [Wołyń](regions/volyn.md)
+     - [Galicja](regions/galicia.md)
+     - [Bukowina](regions/bukovyna.md)
+     - [Zakarpacie](regions/zakarpattia.md)
+     - [Besarabia](regions/bessarabia.md)
+     - [Centrum i Południe](regions/center-south.md)
+   - [Regiony genealogiczne](areas/index.md)
+     - [Powiat włodzimierski](areas/volodymyr-povit.md)
+     - [Kamionka Wołoska](areas/kamianka-voloska.md)
+7. [Genealogia innych krajów](countries/index.md)
+   - [Polska](countries/poland.md)
+   - [Emigranci: jak znaleźć wieś pochodzenia](countries/emigrants.md)
+8. [Genealogia genetyczna](genetics/index.md)
+   - [Dopasowania i segmenty](genetics/matches.md)
+9. [Jak pomaga Predok](predok.md)
+   - [Jak zindeksować sprawę dla Predoka](indexing.md)
+10. [Narzędzia badacza](tools/index.md)
+    - [Przeglądarka Chrome dla agentów](tools/chrome.md)
+    - [GLX — archiwum rodowe w plikach](tools/glx.md)
+    - [git i GitHub do przechowywania badań](tools/git.md)
+<!-- /human -->
+<!-- agents -->
 1. [Wywiady z krewnymi i dokumenty domowe](interviews.md)
 2. [Metoda badawcza](principles/index.md): [genealogiczny standard dowodu](principles/proof-standard/index.md) · [ocena dowodów i poziomy wiarygodności](principles/evidence.md) · [imiennicy i identyfikacja osób](principles/identity.md) · [hipotezy i sprzeczności](principles/hypotheses.md) · [dziennik poszukiwań i wyniki negatywne](principles/research-log.md) · [strategie poszukiwań według sytuacji](principles/strategies.md) · [przykład: rodzice przodka](principles/case-parents.md) · [przykład: imiennicy w jednej parafii](principles/case-namesakes.md)
 3. [Źródła](sources/index.md): [księgi metrykalne](sources/metric-books.md) · [spisy spowiedzi](sources/confession-lists.md) · [skazki rewizyjne](sources/revision-lists.md) · [wykazy duchowieństwa](sources/clergy-registers.md) · [spisy ludności i listy mieszkańców](sources/censuses.md) · [dokumenty wojskowe](sources/military.md) · [dokumenty majątkowe i sądowe](sources/property-court.md) · [prasa, schematyzmy, księgi adresowe](sources/periodicals-schematisms.md) · [rejestracja stanu cywilnego](sources/civil-registration.md) · [inne dokumenty](sources/other-documents.md)
@@ -58,7 +112,6 @@ Rodzinę składa się z kawałków z różnych dokumentów: ksiąg metrykalnych,
 9. [Jak pomaga Predok](predok.md) · [jak zindeksować sprawę dla Predoka](indexing.md)
 10. [Narzędzia badacza](tools/index.md): [przeglądarka Chrome dla agentów](tools/chrome.md) · [GLX — archiwum rodowe w plikach](tools/glx.md) · [git i GitHub do przechowywania badań](tools/git.md)
 
-<!-- agents -->
 ## Dla agentów
 
 Jesteś konsultantem osoby, która bada swój rodowód. Twoim zadaniem jest nie tylko odpowiedzieć na pytanie, ale też prowadzić badanie: podpowiadać, czego i gdzie szukać, jak ocenić znalezisko i jaki ma być następny krok.
