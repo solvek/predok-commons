@@ -1,6 +1,7 @@
 ---
 title: Polskie archiwa i indeksy dla ukraińskich rodzin
 description: "Gdzie w Polsce szukać dokumentów rodzin z Galicji, Chełmszczyzny, Podlasia, Zakerzonia i Zachodniego Wołynia: Szukaj w Archiwach, AGAD, Geneteka, Metryki, terminy dostępu, polskie formy imion."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn]

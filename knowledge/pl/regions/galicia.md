@@ -1,6 +1,7 @@
 ---
 title: "Galicja: księgi greckokatolickie i rzymskokatolickie, CDIAL"
 description: "Przegląd do poszukiwań przodków w Galicji: Austria i Polska, greckokatolickie i rzymskokatolickie księgi metrykalne, zespoły CDIAL, duplikaty w FamilySearch, skorowidze."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 regions: [galicia]

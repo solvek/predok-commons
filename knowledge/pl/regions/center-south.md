@@ -1,6 +1,7 @@
 ---
 title: "Kijowszczyzna, Podole, Lewobrzeże i Południe: źródła i archiwa"
 description: "Czytaj, gdy przodek mieszkał w centrum, na Lewobrzeżu, Słobożańszczyźnie lub na południu przed 1917 rokiem: jakie księgi prowadziło Imperium Rosyjskie, w którym archiwum obwodowym leżą i jak znaleźć sprawę w katalogu."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [center-south]

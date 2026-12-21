@@ -1,6 +1,7 @@
 ---
 title: "Other documents: repressed persons, resettled, emigration, family archive"
 description: "When to read: the family vanished from the village, the ancestor was repressed, resettled or deported, emigrated, or only home papers remain. An overview of the remaining kinds of sources and links to the pages on each major kind."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 records: [other-documents]

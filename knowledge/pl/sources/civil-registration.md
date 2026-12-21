@@ -1,6 +1,7 @@
 ---
 title: "Rejestracja stanu cywilnego: RACS i inne państwa"
 description: "Kiedy czytać: szukasz aktu urodzenia, ślubu lub zgonu z XX wieku albo dziadka z Zakarpacia, Bukowiny czy Polski. Od którego roku i gdzie rejestrowało państwo, co zawiera akt, kto go wydaje i jak zamówić odpis."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn, bukovyna, zakarpattia, bessarabia]

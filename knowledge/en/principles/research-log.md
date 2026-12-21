@@ -1,6 +1,7 @@
 ---
 title: Research log and negative results
 description: "How to record every search, both found and empty, so as not to repeat it: log fields, result statuses, why \"not found\" does not mean \"did not exist\"."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 see: [principles/strategies, tools/glx]

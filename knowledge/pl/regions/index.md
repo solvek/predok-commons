@@ -1,6 +1,7 @@
 ---
 title: "Przeglądy regionalne: od czego zacząć w każdej krainie"
 description: "Krótkie przeglądy regionów Ukrainy dla genealoga: kto rządził terytorium, jakie wyznania i księgi, w jakich archiwach szukać i co jest w sieci."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 see: [places, areas]

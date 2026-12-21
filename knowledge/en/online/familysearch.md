@@ -1,6 +1,7 @@
 ---
 title: FamilySearch for Ukrainian research
 description: "How to use FamilySearch: registration, finding scans of files from Ukrainian archives by call number and creator, the catalogue, indexes, the shared tree, viewing restrictions and citing a scan."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [archives/find-case, sources/metric-books]

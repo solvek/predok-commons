@@ -1,6 +1,7 @@
 ---
 title: "Przykład: rodzice przodka na danych Predoka"
 description: "Prawdziwy, przeanalizowany przykład: jak znaleźć rodziców mężczyzny znanego tylko z patronimiku we wpisach o jego dzieciach i jaki poziom wiarygodności daje wynik. Czytaj, gdy chcesz zobaczyć, jak przechodzić od dzieci do rodziców i gdzie się zatrzymać."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [center-south]

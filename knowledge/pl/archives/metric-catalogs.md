@@ -1,6 +1,7 @@
 ---
 title: Katalogi ksiąg metrykalnych archiwów państwowych
 description: "Tabela opublikowanych katalogów ksiąg metrykalnych: Katalog zbiorczy (10 tomów) i własne katalogi CDIAL, CDIAK, archiwów odeskiego i wołyńskiego — jakie obwody obejmują i skąd je pobrać."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn, center-south, bessarabia]

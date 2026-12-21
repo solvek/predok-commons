@@ -1,6 +1,7 @@
 ---
 title: "Emigranci: jak znaleźć wieś pochodzenia"
 description: "Jak prześledzić przodka emigranta (USA, Kanada, Brazylia, Argentyna, osoby przesiedlone po 1945) wstecz do rodzinnej wsi na Ukrainie: które dokumenty kraju przybycia podają miejsce urodzenia."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [sources/other-documents, online/people-search, places]

@@ -1,6 +1,7 @@
 ---
 title: Genealogiczny standard dowodu (GPS)
 description: "Pięć wymagań, po spełnieniu których wniosek o osobie lub pokrewieństwie można uznać za dowiedziony: wyczerpujące poszukiwania, przypisy, analiza, rozstrzygnięcie sprzeczności, uzasadniony wniosek."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [principles/evidence, principles/hypotheses, principles/proof-standard/confidence-chart]

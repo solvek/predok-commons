@@ -1,6 +1,7 @@
 ---
 title: Evaluating evidence and confidence levels
 description: "How to evaluate a source, information and evidence (original or copy, primary or secondary, direct or indirect) and how to mark every conclusion: confirmed, probable, conjecture."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 see: [principles/proof-standard, principles/identity, principles/hypotheses]

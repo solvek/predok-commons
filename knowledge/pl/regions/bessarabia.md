@@ -1,6 +1,7 @@
 ---
 title: "Besarabia i Budziak: księgi eparchii kiszyniowskiej, Rumunia, Mołdawia"
 description: "Kiedy czytać: przodkowie z Chocimszczyzny, Akermańszczyzny lub Izmaiłszczyzny (Budziak). Które państwa prowadziły wpisy, gdzie leżą księgi metrykalne (Odessa, Kiszyniów), Niemcy, Bułgarzy, Żydzi, jak szukać."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [bessarabia]

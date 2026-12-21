@@ -1,6 +1,7 @@
 ---
 title: "Kyiv region, Podolia, Left Bank and South: sources and archives"
 description: "Read when your ancestor lived in the centre, on the Left Bank, in Sloboda Ukraine or in the south before 1917: which books the Russian Empire kept, which regional archive holds them and how to find a file through a catalogue."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [center-south]

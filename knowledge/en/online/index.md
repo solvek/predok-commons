@@ -1,6 +1,7 @@
 ---
 title: Online resources for tracing ancestors in Ukraine
 description: "Where to find digitized files and records about people online: Predok, Duck Inspector, ARCHIUM, FamilySearch, Wikisource, thematic databases, parish catalogues, sites closed to Ukraine (VPN) — and in which order to go through them."
+created: 2026-12-16
 updated: 2026-12-19
 status: checked
 see: [online/familysearch, online/people-search, online/openheritage, archives/find-case]

@@ -1,6 +1,7 @@
 ---
 title: DNA matches and segments
 description: "When you have a list of autosomal DNA matches: how to read cM and segments, compare platforms, triangulate and not pass a match off as proof."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [genetics, principles/hypotheses]

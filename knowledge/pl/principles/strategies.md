@@ -1,6 +1,7 @@
 ---
 title: Strategie poszukiwań według sytuacji
 description: "Ścieżki poszukiwań dla typowych sytuacji: znane tylko imię i nazwisko, tylko wieś, wieś o zmienionej nazwie, nieznane wyznanie, tylko jednostka wojskowa, tylko przybliżony rok, tylko przekazy rodzinne, sprzeczne źródła, zaginione dokumenty, zmiana miejsca lub nazwiska."
+created: 2026-12-19
 updated: 2026-12-19
 status: checked
 see: [places, principles/identity, online/people-search]

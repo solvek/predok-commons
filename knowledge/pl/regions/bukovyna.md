@@ -1,6 +1,7 @@
 ---
 title: "Bukowina: księgi z Czerniowców, Suczawy i okres rumuński"
 description: "Czytaj, gdy przodek mieszkał na Bukowinie przed 1940 rokiem: które państwo i wyznanie prowadziły księgi, co jest we wpisach, gdzie leżą księgi (Czerniowce, Suczawa), jak szukać w katalogu i czym Chocimszczyzna różni się od Bukowiny."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [bukovyna]

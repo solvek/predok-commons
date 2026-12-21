@@ -1,6 +1,7 @@
 ---
 title: Стандарт генеалогічної достовірності (СГД)
 description: "П'ять вимог, після яких висновок про особу чи родинний зв'язок можна вважати доведеним: вичерпний пошук, посилання, аналіз, розв'язання суперечностей, обґрунтований висновок."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [principles/evidence, principles/hypotheses, principles/proof-standard/confidence-chart]

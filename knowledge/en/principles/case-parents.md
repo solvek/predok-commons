@@ -1,6 +1,7 @@
 ---
 title: "Example: an ancestor's parents from Predok data"
 description: "A real worked example: how to find the parents of a man known only by his patronymic from the records of his children, and what level of confidence the result gives. Read it to see how to move from children to parents and where to stop."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [center-south]

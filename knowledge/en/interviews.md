@@ -1,6 +1,7 @@
 ---
 title: Gathering basic information. Interviewing relatives
 description: What to ask and whom, which home documents to collect and how to record the initial data to start searching archives and online.
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [principles/research-log, places, archives/find-case]

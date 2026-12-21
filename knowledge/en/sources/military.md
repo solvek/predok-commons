@@ -1,6 +1,7 @@
 ---
 title: "Military records: conscription, service, losses, captivity"
 description: "When to read: an ancestor may have served in an army (as a recruit, in 1870–1918, in the Second World War) or ended up a prisoner or on a casualty list. Which records exist for the Russian Empire, Austria-Hungary and the USSR and where to look."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 records: [military]

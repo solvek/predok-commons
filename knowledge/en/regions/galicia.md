@@ -1,6 +1,7 @@
 ---
 title: "Galicia: Greek and Roman Catholic books, CSHAL"
 description: "An overview for tracing ancestors in Galicia: Austria and Poland, Greek and Roman Catholic metric books, CSHAL fonds, duplicates on FamilySearch, reference books."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 regions: [galicia]

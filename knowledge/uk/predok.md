@@ -1,6 +1,7 @@
 ---
 title: Як допомагає Предок
 description: "Що вміє Предок — генеалогічна база України з посиланнями на джерела: як підключити до ШІ, що питати і як додавати відомості."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [online/people-search, archives/find-case, units]

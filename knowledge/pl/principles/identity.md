@@ -1,6 +1,7 @@
 ---
 title: Imiennicy i identyfikacja osób
 description: "Jak odróżnić osoby o takich samych imionach i nazwiskach i jak rozstrzygnąć, czy dwa wpisy dotyczą jednej osoby: wykaz cech, test niemożliwości, szukanie wszystkich imienników."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [principles/case-namesakes, principles/names-dates, sources/confession-lists]

@@ -1,6 +1,7 @@
 ---
 title: "Emigrants: finding the home village"
 description: "How to trace an emigrant ancestor (USA, Canada, Brazil, Argentina, displaced persons after 1945) back to the home village in Ukraine: which documents of the country of arrival name the place of birth."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [sources/other-documents, online/people-search, places]

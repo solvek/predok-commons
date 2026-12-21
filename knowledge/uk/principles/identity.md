@@ -1,6 +1,7 @@
 ---
 title: Тезки й ідентифікація осіб
 description: "Як відрізнити людей з однаковими іменами й прізвищами і як вирішити, чи два записи стосуються однієї особи: перелік ознак, перевірка на неможливість, пошук усіх тезок."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [principles/case-namesakes, principles/names-dates, sources/confession-lists]

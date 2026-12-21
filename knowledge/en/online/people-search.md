@@ -1,6 +1,7 @@
 ---
 title: Searching for ancestors in databases
 description: "Where to search for a specific person by name: Predok first, then Ukrainian indexes, databases of the repressed, of the fallen in the First and Second World Wars, of refugees, Polish and Belarusian resources, surname maps, communities."
+created: 2026-12-16
 updated: 2026-12-19
 status: checked
 see: [predok, sources/other-documents, sources/military]

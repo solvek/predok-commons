@@ -1,6 +1,7 @@
 ---
 title: Archives and call numbers
 description: "How an archival call number is built (fond, inventory, file, folio), which archives hold metric books, who issues documents and how to write a request to an archive."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [archives/find-case, archives/metric-catalogs]

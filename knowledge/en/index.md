@@ -1,6 +1,7 @@
 ---
 title: How to trace ancestors in Ukraine
 description: "A manual for people and AI agents: how to find and prove who your ancestors from Ukraine were — the order of steps, routes by situation, sources, archives, resources, method and tools."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 ---

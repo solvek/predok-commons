@@ -1,6 +1,7 @@
 ---
 title: OpenHeritage dla badacza
 description: "Kiedy i jak korzystać z OpenHeritage: jakie księgi zachowały się dla wsi i wokół niej, jak nazywała się wieś i do jakiego powiatu należała w danym dniu, gdzie był zaginiony chutor lub cmentarz na starej mapie, gdzie nazwisko jest rozpowszechnione; jak znaleźć sprawę, jej skan i archiwum oraz zebrać materiały o wsi w kolekcję; serwer MCP OpenHeritage dla agentów."
+created: 2026-12-11
 updated: 2026-12-11
 status: draft
 see: [places, archives/find-case]

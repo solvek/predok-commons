@@ -1,6 +1,7 @@
 ---
 title: Archiwa i sygnatury spraw
 description: "Jak zbudowana jest sygnatura archiwalna (zespół, opis, sprawa, karta), w których archiwach leżą księgi metrykalne, kto wydaje dokumenty i jak napisać kwerendę do archiwum."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [archives/find-case, archives/metric-catalogs]

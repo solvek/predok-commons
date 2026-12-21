@@ -1,6 +1,7 @@
 ---
 title: Онлайн-ресурси для пошуку предків в Україні
 description: "Де шукати оцифровані справи й записи про людей онлайн: Предок, Качиний інспектор, ARCHIUM, FamilySearch, Вікіджерела, бази за темами, каталоги парафій, сайти, закриті з України (VPN) — і в якому порядку їх перебирати."
+created: 2026-12-16
 updated: 2026-12-19
 status: checked
 see: [online/familysearch, online/people-search, online/openheritage, archives/find-case]

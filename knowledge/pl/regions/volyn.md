@@ -1,6 +1,7 @@
 ---
 title: "Wołyń i Polesie Zachodnie: źródła i archiwa"
 description: "Przegląd do poszukiwań przodków na Wołyniu: Imperium Rosyjskie i Polska, księgi prawosławne i katolickie, archiwa w Łucku, Równem, Żytomierzu i Lwowie, zasoby w sieci."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 regions: [volyn]

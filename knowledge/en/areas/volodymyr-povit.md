@@ -1,6 +1,7 @@
 ---
 title: "Volodymyr povit: parishes, confession and revision lists"
 description: "A guide to finding ancestors in Volodymyr povit of Volhynia governorate: volosts, parishes, metric books, confession lists 1852–1938, revision lists, guides with scans."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 regions: [volyn]

@@ -1,6 +1,7 @@
 ---
 title: Sources for tracing ancestors in Ukraine
 description: "When to read: you do not know which source to choose. An overview of documents that mention ancestors (metric books, confession lists, revisions, censuses, military, property, RAGS records, others), with years, content and where they are kept."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [archives/find-case, sources/metric-books]

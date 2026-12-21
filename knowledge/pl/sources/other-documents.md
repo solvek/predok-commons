@@ -1,6 +1,7 @@
 ---
 title: "Inne dokumenty: represjonowani, przesiedleni, emigracja, archiwum rodzinne"
 description: "Kiedy czytać: rodzina zniknęła ze wsi, przodek był represjonowany, przesiedlony lub wywieziony, wyemigrował albo zostały po nim tylko domowe papiery. Przegląd pozostałych rodzajów źródeł i odnośniki do stron o każdym większym rodzaju."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 records: [other-documents]

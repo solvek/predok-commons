@@ -1,6 +1,7 @@
 ---
 title: Jak zindeksować sprawę dla Predoka
 description: "Dwa sposoby zindeksowania sprawy archiwalnej i wysłania jej do Predoka: ręcznie w arkuszu Google lub Excelu według szablonu albo agentem z umiejętnością Imennyk. Czytać, gdy ktoś chce indeksować dokumenty lub udostępnić swoje indeksy."
+created: 2026-12-14
 updated: 2026-12-14
 status: draft
 see: [reading-scans, sources/metric-books, sources/confession-lists, units]

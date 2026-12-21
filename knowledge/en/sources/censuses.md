@@ -1,6 +1,7 @@
 ---
 title: "Censuses and lists of residents"
 description: "When to read: you need to find an ancestor in a census (1897, Austrian, Polish, Soviet) or in a village household or house book. Which censuses give names, which give only statistics, and what survives."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, bukovyna, zakarpattia, center-south]

@@ -1,6 +1,7 @@
 ---
 title: "GLX: archiwum rodowe w plikach"
 description: "GENEALOGIX (GLX) — otwarty format i program glx do przechowywania rodowodu, źródeł, dowodów i dziennika poszukiwań w plikach: co potrafi, jak zainstalować, jak oznaczać wiarygodność, jak zrobić stronę internetową z drzewem."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [principles/research-log, principles/proof-standard/confidence-chart]

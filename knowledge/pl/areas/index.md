@@ -1,6 +1,7 @@
 ---
 title: "Regiony genealogiczne: informatory o poszczególnych miejscowościach"
 description: "Zwięzłe informatory dla genealoga o poszczególnych miejscowościach: parafie i wsie, jakie sprawy się zachowały, gdzie leżą i co jest dostępne online."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 see: [regions]

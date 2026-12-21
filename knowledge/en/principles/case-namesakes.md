@@ -1,6 +1,7 @@
 ---
 title: "Example: namesakes in one parish from Predok data"
 description: "A real worked example: several men with the same given name and surname live in one village, and there are dozens of records about their children. Read it to see how to tell namesakes apart by patronymic and wife, test for impossibility and avoid merging two people into one."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [center-south]

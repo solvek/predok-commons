@@ -1,6 +1,7 @@
 ---
 title: Genealogia genetyczna
 description: "Jak test DNA pomaga w badaniu rodowodu ukraińskich przodków: rodzaje testów, gdzie porównywać wyniki, co DNA może udowodnić, a czego nie."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 see: [genetics/matches, principles/evidence]

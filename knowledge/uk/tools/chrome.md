@@ -1,6 +1,7 @@
 ---
 title: Браузер Chrome для ШІ-агента
 description: "Як дати ШІ-агентові ваш Chrome із входами на FamilySearch, MyHeritage, сайти архівів: що налаштувати, що агент робить у браузері, правила безпеки й приватності."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [online/familysearch, tools]

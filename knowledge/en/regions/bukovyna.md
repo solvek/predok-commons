@@ -1,6 +1,7 @@
 ---
 title: "Bukovyna: books of Chernivtsi, Suceava and the Romanian period"
 description: "Read when your ancestor lived in Bukovyna before 1940: which state and confession kept the books, what the records contain, where the books lie (Chernivtsi, Suceava), how to search through the catalogue and how the Khotyn region differs from Bukovyna."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [bukovyna]

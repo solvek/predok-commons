@@ -1,6 +1,7 @@
 ---
 title: "Przykład: imiennicy w jednej parafii na danych Predoka"
 description: "Prawdziwy, przeanalizowany przykład: we wsi żyje kilku mężczyzn o tym samym imieniu i nazwisku, a wpisów o ich dzieciach są dziesiątki. Czytaj, gdy chcesz zobaczyć, jak rozdzielić imienników według patronimiku i żony, sprawdzić niemożliwość i nie scalić dwóch osób w jedną."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [center-south]

@@ -1,6 +1,7 @@
 ---
 title: "Volyn and Western Polissia: sources and archives"
 description: "An overview for tracing ancestors in Volyn: the Russian Empire and Poland, Orthodox and Catholic books, archives of Lutsk, Rivne, Zhytomyr and Lviv, online resources."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 regions: [volyn]

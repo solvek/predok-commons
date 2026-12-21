@@ -1,6 +1,7 @@
 ---
 title: How to read handwritten scans with AI
 description: "Nyshporka is a free application that reads cursive on your computer and searches hundreds of folios for a surname: what it does, what to install, how to use it with Predok."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [tools, archives/find-case, sources/metric-books]

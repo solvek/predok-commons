@@ -1,6 +1,7 @@
 ---
 title: Skazki rewizyjne
 description: "Kiedy czytać: przodkowie z Prawobrzeża, Lewobrzeża lub Słobożańszczyzny w latach 1719–1858 i potrzebny jest skład gospodarstwa z wiekiem sprzed ksiąg metrykalnych. Czym są skazki rewizyjne, jakie były rewizje, kogo w nich brak, jak czytać formularz i gdzie są skany."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [volyn, center-south]

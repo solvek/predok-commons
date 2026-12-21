@@ -1,6 +1,7 @@
 ---
 title: "Kamianka Voloska: parishes, metric books, archives"
 description: "A guide to finding ancestors in Kamianka Voloska, Rava-Ruska county: four Greek Catholic parishes, their villages, metric books 1784–1938 and where they are kept."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 regions: [galicia]

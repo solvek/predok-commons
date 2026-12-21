@@ -1,6 +1,7 @@
 ---
 title: "Periodyki, schematyzmy, księgi adresowe"
 description: "Kiedy czytać: wśród przodków był duchowny, nauczyciel lub urzędnik albo trzeba wiedzieć, gdzie ktoś służył lub mieszkał w mieście. Czym są schematyzmy, kalendarze adresowe, księgi pamiątkowe, księgi adresowe i prasa, co w nich jest, czego brak i gdzie czytać je online."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn]

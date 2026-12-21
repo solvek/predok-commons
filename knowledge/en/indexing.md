@@ -1,6 +1,7 @@
 ---
 title: How to index a case for Predok
 description: "Two ways to index an archival case and send it to Predok: by hand in a Google Sheet or Excel from the template, or with an agent and the Imennyk skill. Read when someone wants to index documents or share their indexes."
+created: 2026-12-14
 updated: 2026-12-14
 status: draft
 see: [reading-scans, sources/metric-books, sources/confession-lists, units]

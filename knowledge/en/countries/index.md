@@ -1,6 +1,7 @@
 ---
 title: Genealogy of other countries for Ukrainian families
 description: "In brief, where to look for documents of Ukrainian families abroad: neighbouring states that held Ukrainian lands (Poland, Romania, Moldova, Hungary, Slovakia, Belarus, Russia) and countries of emigration."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [countries/poland, countries/emigrants]

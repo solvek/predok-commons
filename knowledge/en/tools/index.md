@@ -1,6 +1,7 @@
 ---
 title: Tools for the family researcher
 description: "What to install so that an AI agent can lead the research with you: Predok, the Chrome browser with your sign-ins, GLX for keeping the family tree in files, git and GitHub for the history of changes, Nyshporka for reading scans."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [tools/glx, tools/git, tools/chrome, reading-scans]

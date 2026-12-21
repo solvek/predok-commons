@@ -1,6 +1,7 @@
 ---
 title: Git and GitHub to keep your research
 description: "How to keep family research for free in git on GitHub: the history of all changes, a backup, a private repository, what to keep (scans included), how an agent works with it."
+created: 2026-11-24
 updated: 2026-11-24
 status: checked
 see: [tools/glx]

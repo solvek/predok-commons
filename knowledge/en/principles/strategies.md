@@ -1,6 +1,7 @@
 ---
 title: Search strategies by situation
 description: "Search routes for typical situations: only a name is known, only a village, a renamed village, an unknown religion, only a military unit, only an approximate year, only family lore, conflicting sources, lost documents, a change of place or surname."
+created: 2026-12-16
 updated: 2026-12-19
 status: checked
 see: [places, principles/identity, online/people-search]

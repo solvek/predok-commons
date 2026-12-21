@@ -1,6 +1,7 @@
 ---
 title: "Property, court and notarial records"
 description: "When to read: parish registers are missing or thin, and the ancestor owned land, lived on a manorial estate, or left a will or a court case. Which cadastres, estate inventories, court record books, notarial and redemption records exist and what they give for a family tree."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn, center-south]

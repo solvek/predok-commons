@@ -1,6 +1,7 @@
 ---
 title: Confidence fan chart
 description: "How to see on one chart which branches of a family tree are proved and which are weak: what the fan chart shows, its rules, the data it needs and its limits."
+created: 2026-12-16
 updated: 2026-12-21
 status: checked
 see: [principles/evidence, principles/proof-standard]

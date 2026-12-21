@@ -1,6 +1,7 @@
 ---
 title: "Zakarpacie: komitaty węgierskie i eparchia mukaczewska"
 description: "Czytaj, gdy przodek mieszkał na Zakarpaciu przed 1945 rokiem: które państwo i wyznanie prowadziły księgi (greckokatolickie, reformowane, rzymskokatolickie, żydowskie), co jest we wpisach, gdzie leżą księgi (Użhorod, zespół 1606), jak działa rejestracja stanu cywilnego od 1895 roku i jak szukać."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [zakarpattia]

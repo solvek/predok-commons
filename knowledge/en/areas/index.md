@@ -1,6 +1,7 @@
 ---
 title: "Genealogical areas: guides to particular localities"
 description: "Short guides for a genealogist to particular localities: parishes and villages, which files survive, where they are kept and what is online."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 see: [regions]

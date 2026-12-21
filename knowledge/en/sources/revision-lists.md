@@ -1,6 +1,7 @@
 ---
 title: Revision lists
 description: "When to read: your ancestors lived on the Right Bank, Left Bank or in Sloboda Ukraine in 1719–1858 and you need a household with ages before the parish registers. What revision lists are, which revisions there were, who is missing from them, how to read the form and where the scans are."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [volyn, center-south]

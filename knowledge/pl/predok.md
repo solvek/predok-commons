@@ -1,6 +1,7 @@
 ---
 title: Jak pomaga Predok
 description: "Co potrafi Predok — genealogiczna baza danych Ukrainy z odnośnikami do źródeł: jak podłączyć go do AI, o co pytać i jak dodawać informacje."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [online/people-search, archives/find-case, units]

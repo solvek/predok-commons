@@ -1,6 +1,7 @@
 ---
 title: Narzędzia badacza genealogii
 description: "Co zainstalować, aby agent AI prowadził badania razem z tobą: Predok, przeglądarka Chrome z twoimi logowaniami, GLX do przechowywania rodowodu w plikach, git i GitHub do historii zmian, Nyshporka do czytania skanów."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [tools/glx, tools/git, tools/chrome, reading-scans]

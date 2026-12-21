@@ -1,6 +1,7 @@
 ---
 title: FamilySearch для українських досліджень
 description: "Як користуватися FamilySearch: реєстрація, пошук сканів справ українських архівів за шифром і автором, каталог, індекси, спільне дерево, обмеження перегляду й посилання на скан."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [archives/find-case, sources/metric-books]

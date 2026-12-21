@@ -1,6 +1,7 @@
 ---
 title: "Zakarpattia: Hungarian counties and the Mukachevo Eparchy"
 description: "Read when your ancestor lived in Zakarpattia before 1945: which state and confession kept the books (Greek Catholic, Reformed, Roman Catholic, Jewish), what the records contain, where the books lie (Uzhhorod, fond 1606), how civil registration from 1895 works and how to search."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [zakarpattia]

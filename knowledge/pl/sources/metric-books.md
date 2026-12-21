@@ -1,6 +1,7 @@
 ---
 title: Księgi metrykalne
 description: "Kiedy czytać: szukasz daty i rodziców przy urodzeniu, ślubie lub zgonie sprzed rejestracji stanu cywilnego. Jakie są księgi metrykalne, co zawiera wpis i czego w nim brak, gdzie są oryginały, skany i indeksy, jak szukać wpisu i jakie kryje pułapki."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 confessions: [orthodox, greek-catholic, roman-catholic, protestant, jewish]

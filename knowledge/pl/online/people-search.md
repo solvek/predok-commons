@@ -1,6 +1,7 @@
 ---
 title: Poszukiwanie przodków w bazach danych
 description: "Gdzie szukać konkretnej osoby według imienia i nazwiska: najpierw Predok, dalej ukraińskie indeksy, bazy represjonowanych, poległych w I i II wojnie światowej, uchodźców, zasoby polskie i białoruskie, mapy nazwisk, społeczności."
+created: 2026-12-19
 updated: 2026-12-19
 status: checked
 see: [predok, sources/other-documents, sources/military]

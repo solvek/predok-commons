@@ -1,6 +1,7 @@
 ---
 title: "Dokumenty wojskowe: pobór, służba, straty, niewola"
 description: "Kiedy czytać: przodek mógł służyć w wojsku (jako rekrut, w latach 1870–1918, w czasie II wojny światowej) albo trafić do niewoli lub na listy strat. Jakie dokumenty istnieją dla Imperium Rosyjskiego, Austro-Węgier i ZSRR i gdzie ich szukać."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 records: [military]

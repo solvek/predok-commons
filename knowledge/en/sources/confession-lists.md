@@ -1,6 +1,7 @@
 ---
 title: Confession lists
 description: "When to read: you need the composition of a family with ages in a particular year, or you are looking for a person between two metric records. What confession lists contain and lack, how they are laid out, where scans are, how to check them against metric books and revisions."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [volyn, center-south]

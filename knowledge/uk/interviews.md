@@ -1,6 +1,7 @@
 ---
 title: Збір базової інформації. Розпитування родичів
 description: Що й у кого питати, які домашні документи зібрати і як записати початкові дані, щоб почати пошук в архівах і онлайн.
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [principles/research-log, places, archives/find-case]

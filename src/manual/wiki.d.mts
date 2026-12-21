@@ -57,6 +57,8 @@ export interface WikiDoc extends PageDoc {
   file: string;
   title: string;
   description: string;
+  /** `YYYY-MM-DD`, the day the page first came out; absent in a page that has no such date. */
+  created?: string;
   updated: string;
   status: "draft" | "checked";
   facets: WikiFacets;

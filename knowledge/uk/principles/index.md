@@ -1,6 +1,7 @@
 ---
 title: Метод генеалогічного дослідження
 description: "Цикл дослідження від запитання до висновку і правила, що діють на кожному кроці: від відомого до невідомого, вся родина, варіанти написань, джерело до кожного факту."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [principles/proof-standard, principles/evidence, principles/research-log, principles/strategies]

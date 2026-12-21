@@ -1,6 +1,7 @@
 ---
 title: Catalogues of metric books of state archives
 description: "A table of published catalogues of metric books: the Consolidated Catalogue (10 volumes) and the archives' own catalogues of CSHAL, CSHAK, the Odesa and Volyn archives — which regions they cover and where to download them."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn, center-south, bessarabia]

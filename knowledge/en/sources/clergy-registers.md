@@ -1,6 +1,7 @@
 ---
 title: "Clergy returns: the clergy and the parish"
 description: "When to read: an ancestor was a priest, deacon or cantor, or you need the parish of a village and its priest in the Russian Empire. What clergy returns contain, where they are kept and how to use them."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [volyn, center-south]

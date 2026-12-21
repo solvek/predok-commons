@@ -1,6 +1,7 @@
 ---
 title: Spisy spowiedzi
 description: "Kiedy czytać: potrzebujesz składu rodziny z wiekiem w konkretnym roku albo szukasz osoby między dwoma wpisami metrykalnymi. Co spisy spowiedzi zawierają, a czego nie, jak są zbudowane, gdzie są skany, jak je zestawiać z metrykami i rewizjami."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [volyn, center-south]

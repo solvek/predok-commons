@@ -1,6 +1,7 @@
 ---
 title: Finding files for a village, parish or church
 description: "A step-by-step route from the name of a village to a specific file (fond, inventory, file) and its scan: Predok, Duck Inspector, FamilySearch, Wikisource, ARCHIUM, archive catalogues."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [predok, online/familysearch, archives/metric-catalogs, places]

@@ -1,6 +1,7 @@
 ---
 title: "GLX: a family archive in files"
 description: "GENEALOGIX (GLX) — an open format and the glx program for keeping a family tree, sources, evidence and a research log in files: what it does, how to install it, how to mark confidence, how to make a web page with the tree."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [principles/research-log, principles/proof-standard/confidence-chart]

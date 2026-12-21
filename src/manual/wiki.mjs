@@ -51,7 +51,14 @@ export const CONFESSION_NAMES = {
   jewish: "Jewish",
 };
 
-const SCALARS = ["title", "description", "updated", "status", "period"];
+const SCALARS = [
+  "title",
+  "description",
+  "created",
+  "updated",
+  "status",
+  "period",
+];
 const LISTS = {
   regions: WIKI_REGIONS,
   confessions: WIKI_CONFESSIONS,
@@ -107,6 +114,12 @@ export function parseFront(file, text) {
       throw new Error(`${file}: front matter has no ${key}`);
   if (!/^\d{4}-\d{2}-\d{2}$/u.test(front.updated))
     throw new Error(`${file}: updated is not YYYY-MM-DD`);
+  if (front.created !== undefined) {
+    if (!/^\d{4}-\d{2}-\d{2}$/u.test(front.created))
+      throw new Error(`${file}: created is not YYYY-MM-DD`);
+    if (front.created > front.updated)
+      throw new Error(`${file}: created is later than updated`);
+  }
   if (!["draft", "checked"].includes(front.status))
     throw new Error(`${file}: status is neither draft nor checked`);
   if (front.period !== undefined) {
@@ -142,6 +155,7 @@ export function parseWikiFile(file, source, options = {}) {
     file,
     title: front.title,
     description: front.description,
+    ...(front.created === undefined ? {} : { created: front.created }),
     updated: front.updated,
     status: front.status,
     facets: {

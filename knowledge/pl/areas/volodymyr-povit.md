@@ -1,6 +1,7 @@
 ---
 title: "Powiat włodzimierski: parafie, spisy spowiedzi, skazki rewizyjne"
 description: "Informator do poszukiwań przodków w powiecie włodzimierskim guberni wołyńskiej: wołości, parafie, księgi metrykalne, spisy spowiedzi 1852–1938, skazki rewizyjne, informatory ze skanami."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 regions: [volyn]

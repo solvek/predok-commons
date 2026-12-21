@@ -1,6 +1,7 @@
 ---
 title: "Spisy ludności i listy mieszkańców"
 description: "Kiedy czytać: musisz znaleźć przodka w spisie ludności (1897, austriackie, polskie, radzieckie) albo w księdze gospodarstw czy księdze domowej. Które spisy podają imiona, które tylko statystykę i co się zachowało."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, bukovyna, zakarpattia, center-south]

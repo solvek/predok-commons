@@ -1,6 +1,7 @@
 ---
 title: Git i GitHub do przechowywania badań
 description: "Jak bezpłatnie przechowywać badania rodzinne w git na GitHubie: historia wszystkich zmian, kopia zapasowa, prywatne repozytorium, co przechowywać (w tym skany), jak pracuje z tym agent."
+created: 2026-11-24
 updated: 2026-11-24
 status: checked
 see: [tools/glx]

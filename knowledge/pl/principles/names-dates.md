@@ -1,6 +1,7 @@
 ---
 title: Imiona, nazwiska i daty w dokumentach
 description: "Gdy imię lub nazwisko przodka zapisano w różnych językach i formach albo data nie zgadza się z innym dokumentem: warianty pisowni, nazwiska kobiet, przezwiska, stary i nowy styl."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 see: [principles/identity, countries/poland]

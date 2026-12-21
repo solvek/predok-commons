@@ -1,6 +1,7 @@
 ---
 title: Архіви й шифри справ
 description: "Як влаштований архівний шифр (фонд, опис, справа, аркуш), в яких архівах лежать метричні книги, хто видає документи й як написати запит до архіву."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [archives/find-case, archives/metric-catalogs]

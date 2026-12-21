@@ -1,6 +1,7 @@
 ---
 title: Miejsca, miejscowości i zmiany granic na Ukrainie
 description: Jak ustalić państwo, gubernię, powiat, parafię i archiwum w dniu zdarzenia oraz gdzie szukać historycznych nazw wsi, skorowidzów i map.
+created: 2026-12-02
 updated: 2026-12-02
 status: checked
 see: [regions, online/openheritage, archives/find-case]

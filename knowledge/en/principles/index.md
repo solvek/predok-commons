@@ -1,6 +1,7 @@
 ---
 title: The method of genealogical research
 description: "The research cycle from question to conclusion and the rules that hold at every step: from known to unknown, the whole family, spelling variants, a source for every fact."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [principles/proof-standard, principles/evidence, principles/research-log, principles/strategies]

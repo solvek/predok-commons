@@ -1,6 +1,7 @@
 ---
 title: The Genealogical Proof Standard (GPS)
 description: "The five requirements after which a conclusion about a person or a family relationship can be considered proved: exhaustive search, citations, analysis, resolving conflicts, a reasoned conclusion."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [principles/evidence, principles/hypotheses, principles/proof-standard/confidence-chart]

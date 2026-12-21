@@ -1,6 +1,7 @@
 ---
 title: Genetic genealogy
 description: "How a DNA test helps in researching the lineage of Ukrainian ancestors: kinds of tests, where to compare results, what DNA can and cannot prove."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 see: [genetics/matches, principles/evidence]

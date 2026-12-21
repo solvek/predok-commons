@@ -1,6 +1,7 @@
 ---
 title: Zbieranie podstawowych informacji. Rozpytywanie krewnych
 description: O co i kogo pytać, jakie domowe dokumenty zebrać i jak zapisać dane wyjściowe, żeby zacząć poszukiwania w archiwach i w sieci.
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [principles/research-log, places, archives/find-case]

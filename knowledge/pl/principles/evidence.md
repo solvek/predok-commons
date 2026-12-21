@@ -1,6 +1,7 @@
 ---
 title: Ocena dowodów i poziomy wiarygodności
 description: "Jak ocenić źródło, informację i dowód (oryginał czy kopia, pierwotna czy wtórna, bezpośredni czy pośredni) i jak oznaczać każdy wniosek: potwierdzone, prawdopodobne, przypuszczenie."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 see: [principles/proof-standard, principles/identity, principles/hypotheses]

@@ -1,6 +1,7 @@
 ---
 title: Польські архіви й індекси для українських родин
 description: "Де шукати документи родин із Галичини, Холмщини, Підляшшя, Закерзоння й Західної Волині в Польщі: Szukaj w Archiwach, AGAD, Geneteka, Metryki, строки доступу, польські форми імен."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn]

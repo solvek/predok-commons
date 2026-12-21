@@ -1,6 +1,7 @@
 ---
 title: Namesakes and identifying persons
 description: "How to tell apart people with the same name and surname and decide whether two records concern one person: a table of descriptors, impossibility checks, finding all namesakes."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [principles/case-namesakes, principles/names-dates, sources/confession-lists]

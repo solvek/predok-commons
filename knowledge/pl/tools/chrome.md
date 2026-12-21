@@ -1,6 +1,7 @@
 ---
 title: Przeglądarka Chrome dla agenta AI
 description: "Jak dać agentowi AI swojego Chrome'a z logowaniami do FamilySearch, MyHeritage, stron archiwów: co skonfigurować, co agent robi w przeglądarce, zasady bezpieczeństwa i prywatności."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [online/familysearch, tools]

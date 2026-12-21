@@ -1,6 +1,7 @@
 ---
 title: "Periodicals, schematisms, address books"
 description: "When to read: an ancestor was a priest, teacher or official, or you need to know where a person served or lived in a town. What schematisms, address calendars, memorial books, city address books and the press are, what they hold, what they lack and where to read them online."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn]

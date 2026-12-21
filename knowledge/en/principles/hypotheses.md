@@ -1,6 +1,7 @@
 ---
 title: Hypotheses and conflicting sources
 description: "How to state a version, find alternatives, search not only for confirmation but also for refutation, and what to do when sources contradict each other."
+created: 2026-11-27
 updated: 2026-11-27
 status: checked
 see: [principles/evidence, principles/research-log]

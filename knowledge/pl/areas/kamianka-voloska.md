@@ -1,6 +1,7 @@
 ---
 title: "Kamionka Wołoska: parafie, księgi metrykalne, archiwa"
 description: "Informator do poszukiwań przodków w Kamionce Wołoskiej w powiecie rawskim: cztery parafie greckokatolickie, ich wsie, księgi metrykalne 1784–1938 i gdzie leżą."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 regions: [galicia]

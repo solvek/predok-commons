@@ -1,6 +1,7 @@
 ---
 title: Hipotezy i sprzeczne źródła
 description: "Jak sformułować wersję, znaleźć alternatywy, szukać nie tylko potwierdzenia, lecz także obalenia, i co robić, gdy źródła sobie przeczą."
+created: 2026-11-27
 updated: 2026-11-27
 status: checked
 see: [principles/evidence, principles/research-log]

@@ -1,6 +1,7 @@
 ---
 title: Dziennik poszukiwań i wyniki negatywne
 description: "Jak zapisywać każde wyszukiwanie, i udane, i puste, żeby go nie powtarzać: pola dziennika, statusy wyniku, dlaczego „nie znaleziono” nie znaczy „nie było”."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 see: [principles/strategies, tools/glx]

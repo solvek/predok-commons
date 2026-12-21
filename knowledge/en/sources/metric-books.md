@@ -1,6 +1,7 @@
 ---
 title: Metric books
 description: "When to read: you need the date and parents of a birth, marriage or death before civil registration. What kinds of metric books there are, what a record contains and lacks, where originals, scans and indexes are, how to search for a record and what pitfalls it has."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 confessions: [orthodox, greek-catholic, roman-catholic, protestant, jewish]

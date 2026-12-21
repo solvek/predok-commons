@@ -1,6 +1,7 @@
 ---
 title: Dopasowania DNA i segmenty
 description: "Gdy masz listę autosomalnych dopasowań DNA: jak czytać cM i segmenty, porównać platformy, przeprowadzić triangulację i nie uznać dopasowania za dowód."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [genetics, principles/hypotheses]

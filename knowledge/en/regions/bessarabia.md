@@ -1,6 +1,7 @@
 ---
 title: "Bessarabia and Budjak: books of the Chisinau eparchy, Romania, Moldova"
 description: "When to read: ancestors from the Khotyn, Akkerman or Izmail lands (Budjak). Which states kept the records, where the metric books are (Odesa, Chisinau), Germans, Bulgarians, Jews, how to search."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [bessarabia]

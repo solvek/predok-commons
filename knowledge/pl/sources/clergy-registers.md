@@ -1,6 +1,7 @@
 ---
 title: "Wykazy duchowieństwa: kler i parafia"
 description: "Kiedy czytać: w rodzie był duchowny, diakon lub diak albo trzeba ustalić parafię wsi i duchownego w Imperium Rosyjskim. Co zawierają wykazy duchowieństwa (клірові відомості), gdzie leżą i jak z nich korzystać."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [volyn, center-south]

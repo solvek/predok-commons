@@ -1,6 +1,7 @@
 ---
 title: Оцінювання доказів і рівні достовірності
 description: "Як оцінити джерело, інформацію й доказ (оригінал чи копія, первинна чи вторинна, прямий чи непрямий) і як позначати кожен висновок: підтверджено, ймовірно, припущення."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 see: [principles/proof-standard, principles/identity, principles/hypotheses]

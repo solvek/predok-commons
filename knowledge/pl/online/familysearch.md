@@ -1,6 +1,7 @@
 ---
 title: FamilySearch w badaniach ukraińskich
 description: "Jak korzystać z FamilySearch: rejestracja, wyszukiwanie skanów spraw ukraińskich archiwów według sygnatury i twórcy, katalog, indeksy, wspólne drzewo, ograniczenia dostępu i cytowanie skanu."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [archives/find-case, sources/metric-books]

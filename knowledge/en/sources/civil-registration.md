@@ -1,6 +1,7 @@
 ---
 title: "Civil registration: RAGS and other states"
 description: "When to read: you are looking for a record of a 20th-century birth, marriage or death, or for a grandfather from Transcarpathia, Bukovina or Poland. From which year and where the state registered, what is in the record, who issues it and how to order an extract."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn, bukovyna, zakarpattia, bessarabia]

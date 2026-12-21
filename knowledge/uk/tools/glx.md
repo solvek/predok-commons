@@ -1,6 +1,7 @@
 ---
 title: "GLX: родовий архів у файлах"
 description: "GENEALOGIX (GLX) — відкритий формат і програма glx для зберігання родоводу, джерел, доказів і журналу пошуків у файлах: що вміє, як поставити, як позначати достовірність, як зробити вебсторінку з деревом."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [principles/research-log, principles/proof-standard/confidence-chart]

@@ -1,6 +1,7 @@
 ---
 title: "Regional overviews: where to start in each land"
 description: "Short overviews of the regions of Ukraine for a genealogist: who ruled the territory, which confessions and books, which archives to search and what is online."
+created: 2026-11-11
 updated: 2026-11-11
 status: checked
 see: [places, areas]

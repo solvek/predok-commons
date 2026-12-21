@@ -1,6 +1,7 @@
 ---
 title: Jak odczytać rękopiśmienne skany z pomocą AI
 description: "Nyshporka — darmowa aplikacja, która czyta kursywę na twoim komputerze i szuka nazwiska w setkach kart: co potrafi, co zainstalować, jak pracować razem z Predokiem."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [tools, archives/find-case, sources/metric-books]

@@ -1,6 +1,7 @@
 ---
 title: Віялова діаграма достовірності
 description: "Як на одній діаграмі побачити, які гілки родоводу доведені, а які слабкі: що показує віялова діаграма, її правила, потрібні дані й обмеження."
+created: 2026-12-16
 updated: 2026-12-21
 status: checked
 see: [principles/evidence, principles/proof-standard]

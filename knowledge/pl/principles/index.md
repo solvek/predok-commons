@@ -1,6 +1,7 @@
 ---
 title: Metoda badań genealogicznych
 description: "Cykl badawczy od pytania do wniosku i zasady obowiązujące na każdym kroku: od znanego do nieznanego, cała rodzina, warianty zapisu, źródło dla każdego faktu."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [principles/proof-standard, principles/evidence, principles/research-log, principles/strategies]

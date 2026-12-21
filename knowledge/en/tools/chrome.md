@@ -1,6 +1,7 @@
 ---
 title: The Chrome browser for an AI agent
 description: "How to give an AI agent your Chrome with sign-ins to FamilySearch, MyHeritage, archive sites: what to set up, what the agent does in the browser, rules of security and privacy."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [online/familysearch, tools]

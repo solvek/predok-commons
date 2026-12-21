@@ -1,6 +1,7 @@
 ---
 title: Rules of units
 description: "Predok units: a monthly limit of 1000 units per 30 days, saved units, the order of spending, what requests cost, the warning and the refusal, what stays free. Read it when someone asks about units or a spent limit."
+created: 2026-12-01
 updated: 2026-12-01
 status: draft
 see: [predok]

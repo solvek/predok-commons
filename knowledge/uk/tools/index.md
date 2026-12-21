@@ -1,6 +1,7 @@
 ---
 title: Інструменти дослідника родоводу
 description: "Що поставити, щоб ШІ-агент вів дослідження разом з вами: Предок, браузер Chrome із вашими входами, GLX для зберігання родоводу у файлах, git і GitHub для історії змін, Нишпорка для читання сканів."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [tools/glx, tools/git, tools/chrome, reading-scans]

@@ -1,6 +1,7 @@
 ---
 title: Wyszukiwanie spraw dla wsi, parafii lub cerkwi
 description: "Ścieżka krok po kroku od nazwy wsi do konkretnej sprawy (zespół, opis, sprawa) i jej skanu: Predok, Kaczy Inspektor, FamilySearch, Wikiźródła, ARCHIUM, katalogi archiwów."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [predok, online/familysearch, archives/metric-catalogs, places]

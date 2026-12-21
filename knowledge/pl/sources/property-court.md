@@ -1,6 +1,7 @@
 ---
 title: "Dokumenty majątkowe, sądowe i notarialne"
 description: "Kiedy czytać: metryk nie ma lub jest ich za mało, a przodek miał ziemię, mieszkał w dobrach dworskich, zostawił testament lub sprawę sądową. Jakie są katastry, inwentarze, księgi grodzkie i ziemskie, dokumenty notarialne i wykupowe i co dają dla genealogii."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn, center-south]

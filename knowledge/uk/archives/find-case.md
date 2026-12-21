@@ -1,6 +1,7 @@
 ---
 title: Пошук справ для села, парафії чи церкви
 description: "Покроковий маршрут від назви села до конкретної справи (фонд, опис, справа) і її скана: Предок, Качиний інспектор, FamilySearch, Вікіджерела, ARCHIUM, каталоги архівів."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [predok, online/familysearch, archives/metric-catalogs, places]

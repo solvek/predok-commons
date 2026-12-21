@@ -1,6 +1,7 @@
 ---
 title: Як проіндексувати справу для Предка
 description: "Два способи проіндексувати архівну справу й надіслати в Предок: вручну в Google-таблиці чи Excel за шаблоном або агентом зі скілом Іменник. Читати, коли людина хоче індексувати документи чи поділитися індексами."
+created: 2026-12-14
 updated: 2026-12-14
 status: draft
 see: [reading-scans, sources/metric-books, sources/confession-lists, units]

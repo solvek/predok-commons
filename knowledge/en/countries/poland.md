@@ -1,6 +1,7 @@
 ---
 title: Polish archives and indexes for Ukrainian families
 description: "Where in Poland to look for documents of families from Galicia, the Kholm region, Podlachia, Zakerzonnia and Western Volyn: Szukaj w Archiwach, AGAD, Geneteka, Metryki, access periods, Polish name forms."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 regions: [galicia, volyn]

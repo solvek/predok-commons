@@ -1,6 +1,7 @@
 ---
 title: Names, surnames and dates in documents
 description: "When an ancestor's given name or surname is written in different languages and forms, or a date does not match another document: spelling variants, women's surnames, nicknames, old and new style."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 see: [principles/identity, countries/poland]

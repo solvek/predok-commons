@@ -1,6 +1,7 @@
 ---
 title: Places, settlements and border changes in Ukraine
 description: How to determine the state, governorate, uyezd, parish and archive at the date of an event, and where to find historical village names, gazetteers and maps.
+created: 2026-12-02
 updated: 2026-12-02
 status: checked
 see: [regions, online/openheritage, archives/find-case]

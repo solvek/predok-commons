@@ -1,6 +1,7 @@
 ---
 title: Wachlarzowy wykres wiarygodności
 description: "Jak na jednym wykresie zobaczyć, które gałęzie rodowodu są dowiedzione, a które słabe: co pokazuje wachlarzowy wykres, jego zasady, potrzebne dane i ograniczenia."
+created: 2026-12-19
 updated: 2026-12-21
 status: checked
 see: [principles/evidence, principles/proof-standard]

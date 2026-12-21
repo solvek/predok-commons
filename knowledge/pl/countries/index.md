@@ -1,6 +1,7 @@
 ---
 title: Genealogia innych krajów dla ukraińskich rodzin
 description: "W skrócie, gdzie szukać dokumentów ukraińskich rodzin za granicą: sąsiednie państwa, do których należały ziemie ukraińskie (Polska, Rumunia, Mołdawia, Węgry, Słowacja, Białoruś, Rosja), i kraje emigracji."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [countries/poland, countries/emigrants]

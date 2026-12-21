@@ -1,6 +1,7 @@
 ---
 title: Місця, населені пункти й зміни кордонів в Україні
 description: Як визначити державу, губернію, повіт, парафію й архів на дату події, і де шукати історичні назви сіл, довідники та карти.
+created: 2026-12-02
 updated: 2026-12-02
 status: checked
 see: [regions, online/openheritage, archives/find-case]

@@ -1,6 +1,7 @@
 ---
 title: Źródła do poszukiwań przodków na Ukrainie
 description: "Kiedy czytać: nie wiesz, które źródło wybrać. Przegląd dokumentów, w których wymieniono przodków (księgi metrykalne, spisy spowiedzi, rewizje, spisy ludności, wojskowe, majątkowe, akty RACS, inne), z latami, treścią i miejscem przechowywania."
+created: 2026-11-23
 updated: 2026-11-23
 status: checked
 see: [archives/find-case, sources/metric-books]

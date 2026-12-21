@@ -1,6 +1,7 @@
 ---
 title: How Predok helps
 description: "What Predok can do — the Ukrainian genealogical database with links to sources: how to connect it to AI, what to ask and how to add information."
+created: 2026-12-11
 updated: 2026-12-11
 status: checked
 see: [online/people-search, archives/find-case, units]

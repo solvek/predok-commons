@@ -1,6 +1,7 @@
 ---
 title: OpenHeritage for researchers
 description: "When and how to use OpenHeritage: which registers survive for a village and around it, what a village was called and which county it belonged to on a date, where a vanished hamlet or cemetery was on an old map, where a surname is common; how to find a file, its scan and archive and gather material about a village into a collection; the OpenHeritage MCP server for agents."
+created: 2026-12-11
 updated: 2026-12-11
 status: draft
 see: [places, archives/find-case]

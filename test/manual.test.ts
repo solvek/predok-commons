@@ -98,6 +98,15 @@ describe("the front matter", () => {
     expect(() => parseFront("x.md", `${base}title: "again"`)).toThrow(
       /repeated/,
     );
+    expect(() => parseFront("x.md", `${base}created: 2026-1-1`)).toThrow(
+      /created is not/,
+    );
+    expect(() => parseFront("x.md", `${base}created: 2026-02-01`)).toThrow(
+      /later than updated/,
+    );
+    expect(parseFront("x.md", `${base}created: 2026-01-01`).created).toBe(
+      "2026-01-01",
+    );
     expect(() => parseFront("x.md", "title: T")).toThrow(/no description/);
   });
 });

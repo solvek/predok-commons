@@ -1,6 +1,7 @@
 ---
 title: Zasady jednostek
 description: "Jednostki Predoka: miesięczny limit 1000 jednostek na 30 dni, zgromadzone jednostki, kolejność pobierania, cena zapytań, ostrzeżenie i odmowa, co pozostaje bezpłatne. Czytaj, gdy pytają o jednostki lub wyczerpany limit."
+created: 2026-12-01
 updated: 2026-12-01
 status: draft
 see: [predok]

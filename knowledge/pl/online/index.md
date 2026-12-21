@@ -1,6 +1,7 @@
 ---
 title: Zasoby online do poszukiwania przodków w Ukrainie
 description: "Gdzie szukać online zdigitalizowanych spraw i wpisów o ludziach: Predok, Kaczy Inspektor, ARCHIUM, FamilySearch, Wikiźródła, bazy tematyczne, katalogi parafii, strony niedostępne z Ukrainy (VPN) — i w jakiej kolejności je przeglądać."
+created: 2026-12-19
 updated: 2026-12-19
 status: checked
 see: [online/familysearch, online/people-search, online/openheritage, archives/find-case]

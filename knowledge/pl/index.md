@@ -1,6 +1,7 @@
 ---
 title: Jak szukać przodków na Ukrainie
 description: "Podręcznik dla ludzi i agentów AI: jak odnaleźć i udowodnić, kim byli twoi przodkowie z Ukrainy — kolejność działań, ścieżki według sytuacji, źródła, archiwa, zasoby, metoda i narzędzia."
+created: 2026-11-26
 updated: 2026-11-26
 status: checked
 ---
