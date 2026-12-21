@@ -1,6 +1,6 @@
 {
   "name": "@predok/commons",
-  "version": "0.8.13",
+  "version": "0.8.14",
   "description": "What the Predok projects share in the open: small plain-ESM modules, the tool that copies them, and the knowledge base of Ukrainian genealogy",
   "license": "MIT",
   "type": "module",
