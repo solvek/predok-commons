@@ -4,7 +4,7 @@ description: "What Predok can do — the Ukrainian genealogical database with li
 created: 2026-12-11
 updated: 2026-12-11
 status: checked
-see: [online/people-search, archives/find-case, units]
+see: [online/people-search, archives/find-case]
 ---
 
 # How Predok helps
@@ -13,7 +13,7 @@ see: [online/people-search, archives/find-case, units]
 
 ## Connecting
 
-You can work with Predok in three ways: talk to it in the [chat on the site](https://predok.ai/en/help/chat), connect it as a [connector to an AI assistant](https://predok.ai/en/help/connector) (ChatGPT, Claude, Gemini and others), or install the [plugin for agents](https://predok.ai/en/help/agents) (Claude Code, Codex, OpenCode and others). What to choose is on the page [How to work with Predok](https://predok.ai/en/help). After connecting, ask in ordinary words; the assistant will turn to Predok itself and show cards with sources. Requests are counted in units — [rules of units](units.md).
+You can work with Predok in three ways: talk to it in the [chat on the site](https://predok.ai/en/help/chat), connect it as a [connector to an AI assistant](https://predok.ai/en/help/connector) (ChatGPT, Claude, Gemini and others), or install the [plugin for agents](https://predok.ai/en/help/agents) (Claude Code, Codex, OpenCode and others). What to choose is on the page [How to work with Predok](https://predok.ai/en/help). After connecting, ask in ordinary words; the assistant will turn to Predok itself and show cards with sources. Requests are counted in units.
 
 The simplest way is to give your AI a ready prompt:
 

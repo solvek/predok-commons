@@ -4,7 +4,7 @@ description: "Dwa sposoby zindeksowania sprawy archiwalnej i wysłania jej do Pr
 created: 2026-12-14
 updated: 2026-12-14
 status: draft
-see: [reading-scans, sources/metric-books, sources/confession-lists, units]
+see: [reading-scans, sources/metric-books, sources/confession-lists]
 ---
 
 # Jak zindeksować sprawę dla Predoka
@@ -49,7 +49,7 @@ Wszystko wysyła się przez [formularz wkładu](https://predok.ai/pl/contribute/
 Zamiast pliku można podać bezpośredni link `http(s)` do pliku albo link do pliku na Dysku Google. Przed wysłaniem akceptujesz [warunki wkładu](https://predok.ai/pl/contribute/consent). Kurator Predoka porównuje próbkę odczytu ze skanami; stan wkładu widać w [profilu](https://predok.ai/pl/account). Co dzieje się z nim dalej — na stronie [wkładów](https://predok.ai/pl/contribute).
 
 <!-- awards -->
-Za bank i arkusz, gdy zostaną przyjęte, nalicza się jednostki za nowych ludzi, zdarzenia i powiązania; za drzewo jednostek się nie nalicza. Szczegóły — [zasady jednostek](units.md#jak-zarobić-jednostki).
+Za bank i arkusz, gdy zostaną przyjęte, nalicza się jednostki za nowych ludzi, zdarzenia i powiązania; za drzewo jednostek się nie nalicza.
 <!-- /awards -->
 
 <!-- agents -->

@@ -4,7 +4,7 @@ description: "Two ways to index an archival case and send it to Predok: by hand 
 created: 2026-12-14
 updated: 2026-12-14
 status: draft
-see: [reading-scans, sources/metric-books, sources/confession-lists, units]
+see: [reading-scans, sources/metric-books, sources/confession-lists]
 ---
 
 # How to index a case for Predok
@@ -49,7 +49,7 @@ Everything is sent through the [contribution form](https://predok.ai/en/contribu
 Instead of a file you can give a direct `http(s)` link to the file or a link to a file in Google Drive. Before sending you accept the [terms of contribution](https://predok.ai/en/contribute/consent). Predok's curator checks a sample of the reading against the scans; the state of a contribution is in your [profile](https://predok.ai/en/account). What happens to it next is on the [contributions](https://predok.ai/en/contribute) page.
 
 <!-- awards -->
-A bank and a spreadsheet, once accepted, earn units for new people, events and ties; a tree earns none. Details are in the [rules of units](units.md#how-to-earn-units).
+A bank and a spreadsheet, once accepted, earn units for new people, events and ties; a tree earns none.
 <!-- /awards -->
 
 <!-- agents -->

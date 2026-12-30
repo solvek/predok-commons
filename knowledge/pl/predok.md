@@ -4,7 +4,7 @@ description: "Co potrafi Predok — genealogiczna baza danych Ukrainy z odnośni
 created: 2026-12-11
 updated: 2026-12-11
 status: checked
-see: [online/people-search, archives/find-case, units]
+see: [online/people-search, archives/find-case]
 ---
 
 # Jak pomaga Predok
@@ -13,7 +13,7 @@ see: [online/people-search, archives/find-case, units]
 
 ## Podłączenie
 
-Z Predokiem możesz pracować na trzy sposoby: rozmawiać z nim na [czacie na stronie](https://predok.ai/pl/help/chat), podłączyć go jako [konektor do asystenta AI](https://predok.ai/pl/help/connector) (ChatGPT, Claude, Gemini i inne) albo zainstalować [wtyczkę dla agentów](https://predok.ai/pl/help/agents) (Claude Code, Codex, OpenCode i inne). Co wybrać — na stronie [Jak pracować z Predokiem](https://predok.ai/pl/help). Po podłączeniu pytaj zwykłymi słowami; asystent sam zwróci się do Predoka i pokaże karty ze źródłami. Zapytania są liczone w jednostkach — [zasady jednostek](units.md).
+Z Predokiem możesz pracować na trzy sposoby: rozmawiać z nim na [czacie na stronie](https://predok.ai/pl/help/chat), podłączyć go jako [konektor do asystenta AI](https://predok.ai/pl/help/connector) (ChatGPT, Claude, Gemini i inne) albo zainstalować [wtyczkę dla agentów](https://predok.ai/pl/help/agents) (Claude Code, Codex, OpenCode i inne). Co wybrać — na stronie [Jak pracować z Predokiem](https://predok.ai/pl/help). Po podłączeniu pytaj zwykłymi słowami; asystent sam zwróci się do Predoka i pokaże karty ze źródłami. Zapytania są liczone w jednostkach.
 
 Najprościej dać swojemu AI gotowy prompt:
 

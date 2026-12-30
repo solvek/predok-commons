@@ -4,7 +4,7 @@ description: "Два способи проіндексувати архівну 
 created: 2026-12-14
 updated: 2026-12-14
 status: draft
-see: [reading-scans, sources/metric-books, sources/confession-lists, units]
+see: [reading-scans, sources/metric-books, sources/confession-lists]
 ---
 
 # Як проіндексувати справу для Предка
@@ -49,7 +49,7 @@ see: [reading-scans, sources/metric-books, sources/confession-lists, units]
 Замість файла можна дати пряме посилання `http(s)` на файл чи посилання на файл у Google Drive. Перед надсиланням ви погоджуєтеся з [умовами внеску](https://predok.ai/uk/contribute/consent). Куратор Предка звіряє вибірку прочитаного зі сканами; стан внеску видно в [профілі](https://predok.ai/uk/account). Що з ним відбувається далі — на сторінці [внесків](https://predok.ai/uk/contribute).
 
 <!-- awards -->
-За банку й таблицю, коли їх прийнято, нараховують юніти за нових людей, події й зв'язки; за дерево юнітів не нараховують. Докладно — [правила юнітів](units.md#як-заробити-юніти).
+За банку й таблицю, коли їх прийнято, нараховують юніти за нових людей, події й зв'язки; за дерево юнітів не нараховують.
 <!-- /awards -->
 
 <!-- agents -->

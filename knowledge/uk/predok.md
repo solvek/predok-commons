@@ -4,7 +4,7 @@ description: "Що вміє Предок — генеалогічна база �
 created: 2026-12-11
 updated: 2026-12-11
 status: checked
-see: [online/people-search, archives/find-case, units]
+see: [online/people-search, archives/find-case]
 ---
 
 # Як допомагає Предок
@@ -13,7 +13,7 @@ see: [online/people-search, archives/find-case, units]
 
 ## Підключення
 
-З Предком можна працювати трьома способами: розмовляти в [чаті на сайті](https://predok.ai/uk/help/chat), підключити його [конектором до ШІ-асистента](https://predok.ai/uk/help/connector) (ChatGPT, Claude, Gemini та ін.) або встановити [плагін для агентів](https://predok.ai/uk/help/agents) (Claude Code, Codex, OpenCode та ін.). Що обрати — на сторінці [Як працювати з Предком](https://predok.ai/uk/help). Після підключення питайте звичайними словами; асистент сам звернеться до Предка й покаже картки з джерелами. Запити рахуються в юнітах — [правила юнітів](units.md).
+З Предком можна працювати трьома способами: розмовляти в [чаті на сайті](https://predok.ai/uk/help/chat), підключити його [конектором до ШІ-асистента](https://predok.ai/uk/help/connector) (ChatGPT, Claude, Gemini та ін.) або встановити [плагін для агентів](https://predok.ai/uk/help/agents) (Claude Code, Codex, OpenCode та ін.). Що обрати — на сторінці [Як працювати з Предком](https://predok.ai/uk/help). Після підключення питайте звичайними словами; асистент сам звернеться до Предка й покаже картки з джерелами. Запити рахуються в юнітах.
 
 Найпростіше віддати своєму ШІ готовий промпт:
 
